@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog de Cirugía · Monserrat Miller</title>
+<meta name="description" content="Blog personal de cirugía de una estudiante de medicina, organizado como una sola página con menú arriba. Tiene secciones de inicio, clases por semana, talleres, rotación, multimedia y trabajos, con documentos que se pasan como diapositivas. Estilo pastel rosa y verde salvia con títulos grandes y franjas en letra cursiva.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5.0.0/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5.0.0/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/pacifico@5.0.0/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/outfit@5.0.0/300.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/outfit@5.0.0/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/outfit@5.0.0/500.css">
+<style>
+/* VOICE: tierna, clara, de estudiante orgullosa de su rotación
+   IDEA: cuaderno de cirugía con separadores de color (franjas)
+   PICTURE: foto de portada con tarjeta blanca y su figura en la esquina
+   COLOUR and TYPE: rosa pastel dominante, salvia de apoyo, rosa fuerte de acento; Oswald + Pacifico + Outfit
+   LAYOUT: una página larga, menú fijo arriba, secciones con título y línea */
+:root{color-scheme:light;--pink:#F4C6D4;--pink2:#FBE4EB;--rose:#E68AA6;--wine:#8E3B5A;--sage:#DCE8DA;--sage2:#9DB59F;--sageInk:#3F5A42;--ink:#3B2A31;--mute:#7E6870;--bg:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Outfit',system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+.T{font-family:'Oswald',sans-serif;font-weight:500;letter-spacing:.03em;line-height:1.08;text-transform:uppercase;text-wrap:balance;margin:0}
+.bar{height:5px;border-radius:4px;background:var(--rose);margin:16px auto;width:min(420px,60%)}
+.band{background:var(--pink);text-align:center;padding:16px 20px;font-family:'Pacifico',cursive;font-size:clamp(20px,3vw,26px);line-height:1.4;color:var(--wine);margin:0}
+.band.sage{background:var(--sage);color:var(--sageInk)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(4vw,16px)}
+.ph{background:repeating-linear-gradient(135deg,#E9C9D4 0 14px,#EFD4DD 14px 28px);display:flex;align-items:center;justify-content:center;color:var(--wine);font-size:14px;text-align:center;padding:12px;border-radius:18px}
+.ph.sage{background:repeating-linear-gradient(135deg,#CFE0CC 0 14px,#DAE8D7 14px 28px);color:var(--sageInk)}
+.todo{color:var(--mute);font-style:italic}
+section.sec{padding-bottom:64px}
+.sh{text-align:center;padding:56px 16px 0}
+.sh .T{font-size:clamp(32px,5vw,48px)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #F3E3E9;display:flex;align-items:center;gap:12px;padding:8px max(3vw,12px)}
+.logo{font-family:'Oswald';font-size:18px;letter-spacing:.06em;white-space:nowrap;color:var(--ink);text-decoration:none;flex:none}
+.menu{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-left:auto;-webkit-overflow-scrolling:touch}
+.menu::-webkit-scrollbar{display:none}
+.menu a{flex:none;padding:10px 13px;border-radius:999px;color:var(--mute);text-decoration:none;font-size:15px;white-space:nowrap}
+.menu a.on{background:var(--pink);color:#7A2E4A}
+.note{background:#FFF6E5;color:#7A4E0B;font-size:13px;text-align:center;padding:8px 16px}
+@media(max-width:700px){.nav{flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px}.logo{padding:0 16px}.menu{margin-left:0;padding:0 10px}}
+</style>
+<nav class="nav" aria-label="Secciones">
+ <a class="logo" href="#inicio" id="logo">BLOG DE CIRUGÍA</a>
+ <div class="menu" id="menu">
+  <a href="#inicio" data-s="inicio">Inicio</a><a href="#clases" data-s="clases">Clases</a><a href="#talleres" data-s="talleres">Talleres</a><a href="#rotacion" data-s="rotacion">Rotación</a><a href="#multimedia" data-s="multimedia">Multimedia</a><a href="#trabajos" data-s="trabajos">Trabajos</a>
+ </div>
+</nav>
+<div class="note" id="note" hidden>Blog en construcción: lo que está entre corchetes se reemplaza con tu información.</div>
+
+<main id="main">
+
+<style>
+.hero{position:relative;min-height:min(560px,80vh);display:grid;place-items:center;padding:48px 16px}
+.hero>#heroImg{position:absolute;inset:0}.hero>#heroImg>*{width:100%;height:100%;object-fit:cover;border-radius:0}.hero>#heroImg .ph{align-items:flex-start;justify-content:flex-end;padding:16px 20px}
+.xx{position:absolute;inset:0;border-radius:0;align-items:flex-start;justify-content:flex-end;padding:16px 20px}
+.box{position:relative;background:#fff;border-radius:22px;padding:clamp(24px,4vw,40px) clamp(20px,4vw,48px) 28px;text-align:center;width:min(620px,100%);box-shadow:0 10px 40px rgba(59,42,49,.12)}
+.box .T{font-size:clamp(32px,6vw,56px)}
+.box .who{font-family:'Oswald';letter-spacing:.12em;font-size:clamp(16px,2.4vw,20px);color:var(--wine)}
+.box small{display:block;color:var(--mute);font-size:14px;margin-top:6px}
+.box img{position:absolute;right:-28px;bottom:-6px;width:clamp(40px,6vw,58px)}
+@media(max-width:600px){.box img{right:-8px}}
+.about{background:var(--pink2)}
+.about .in,.place .in{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:36px;align-items:center;padding-block:40px}
+#smFoto>*{height:420px;width:100%;object-fit:cover;border-radius:18px}.about .ph{height:420px;background:repeating-linear-gradient(135deg,#fff 0 14px,#FFF6F8 14px 28px)}
+.place .in{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+#cFoto>*{height:320px;width:100%;object-fit:cover;border-radius:18px}
+.kick{font-size:13px;letter-spacing:.14em;color:var(--sageInk);margin-bottom:6px}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,250px));justify-content:center;gap:22px;padding-top:32px}
+.person{text-align:center}
+.person .ph,.person img{height:260px;width:100%;object-fit:cover;border-radius:18px}
+.person h3{font-family:'Oswald';font-weight:500;font-size:19px;letter-spacing:.04em;color:var(--wine);margin:12px 0 0}
+.person p{margin:0;color:var(--mute);font-size:14px}
+@media(max-width:700px){.about .in,.place .in{grid-template-columns:minmax(0,1fr);gap:20px}#smFoto>*{height:420px;width:100%;object-fit:cover;border-radius:18px}#smFoto>*{height:360px}.people{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.person .ph,.person img{height:180px}.person h3{font-size:16px}}
+</style>
+<section id="inicio" class="sec" data-s="inicio">
+ <div class="hero"><div id="heroImg"></div>
+  <div class="box"><h1 class="T" id="hNombre"></h1><div class="bar"></div><div class="who" id="hAutora"></div><small id="hSub"></small><img id="hFig" alt="Ilustración de Monserrat con bata quirúrgica"></div>
+ </div>
+ <p class="band sage" id="hFrase"></p>
+
+ <div class="sh"><h2 class="T">Sobre mí</h2><div class="bar"></div></div>
+ <div class="about"><div class="in wrap"><div id="smFoto"></div><div id="smTexto"></div></div></div>
+
+ <div class="sh"><h2 class="T">Mi lugar de rotación</h2><div class="bar" style="background:var(--sage2)"></div></div>
+ <p class="band sage" id="cNombre"></p>
+ <div class="place"><div class="in wrap"><div id="cFoto"></div><div><div class="kick">CENTRO DE ROTACIÓN</div><div id="cTexto"></div></div></div></div>
+
+ <div class="sh"><h2 class="T">Mis preceptores</h2><div class="bar"></div></div>
+ <div class="wrap"><div class="people" id="preceptores"></div></div>
+
+ <div class="sh"><h2 class="T">Mis profesores</h2><div class="bar" style="background:var(--sage2)"></div></div>
+ <div class="wrap"><div class="people" id="profesores"></div></div>
+</section>
+
+<style>
+.acc{display:grid;gap:12px;padding-top:32px}
+details.wk{border-radius:18px;overflow:hidden;background:var(--pink2)}
+details.wk>summary,details.cl>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px}
+details>summary::-webkit-details-marker{display:none}
+details.wk>summary{background:var(--pink);padding:14px 22px;font-family:'Pacifico';font-size:clamp(20px,3vw,24px);color:var(--wine);min-height:56px}
+.chev{flex:none;width:30px;height:30px;border-radius:50%;background:#fff;display:grid;place-items:center;font-family:'Outfit';font-size:18px;transition:transform .2s}
+details[open]>summary .chev{transform:rotate(180deg)}
+.wk .inner{padding:14px;display:grid;gap:10px}
+details.cl{background:#fff;border-radius:14px}
+details.cl>summary{padding:14px 18px;font-weight:500;font-size:17px;min-height:52px}
+details.cl .chev{background:var(--pink2);width:26px;height:26px;font-size:15px}
+.cl .inner{padding:0 14px 16px}
+.empty{padding:16px;color:var(--mute);font-style:italic;text-align:center}
+</style>
+<section id="clases" class="sec" data-s="clases">
+ <div class="sh"><h2 class="T">Clases</h2><div class="bar"></div></div>
+ <div class="wrap"><div class="acc" id="semanas"></div></div>
+</section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;padding-top:32px}
+.card{display:flex;align-items:center;justify-content:center;text-align:center;min-height:150px;padding:22px;border-radius:20px;background:var(--pink2);color:var(--ink);text-decoration:none;font-family:'Oswald';font-weight:500;font-size:22px;letter-spacing:.03em;line-height:1.2;text-transform:uppercase;border:2px solid transparent;transition:border-color .2s,transform .2s}
+.card:nth-child(even){background:var(--sage)}
+.card:hover{border-color:var(--rose);transform:translateY(-2px)}
+</style>
+<section id="talleres" class="sec" data-s="talleres">
+ <div class="sh"><h2 class="T">Talleres</h2><div class="bar" style="background:var(--sage2)"></div></div>
+ <div class="wrap"><div class="cards" id="tallerCards"></div></div>
+</section>
+
+<style>
+.docs{display:grid;gap:28px;padding-top:28px}
+.doc h3{font-family:'Pacifico';font-weight:400;font-size:clamp(20px,3vw,24px);color:var(--wine);text-align:center;margin:0 0 12px;background:var(--pink);padding:12px;border-radius:14px}
+.doc:nth-child(even) h3{background:var(--sage);color:var(--sageInk)}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,420px));justify-content:center;gap:16px}
+.vid iframe,.vid video,.vid .ph{border:0;width:100%;aspect-ratio:16/9;border-radius:16px}.vid video,.vid iframe{background:#000}
+.vid p{margin:6px 0 0;font-size:14px;color:var(--mute);text-align:center}
+</style>
+<section id="rotacion" class="sec" data-s="rotacion">
+ <div class="sh"><h2 class="T">Rotación</h2><div class="bar"></div></div>
+ <div class="wrap"><div class="docs" id="rotDocs"></div></div>
+</section>
+<section id="multimedia" class="sec" data-s="multimedia">
+ <div class="sh"><h2 class="T">Multimedia</h2><div class="bar" style="background:var(--sage2)"></div></div>
+ <div class="wrap"><div class="docs" id="multi"></div></div>
+</section>
+<section id="trabajos" class="sec" data-s="trabajos">
+ <div class="sh"><h2 class="T">Trabajos</h2><div class="bar"></div></div>
+ <div class="wrap"><div class="docs" id="trab"></div></div>
+</section>
+</main>
+
+<style>
+#tallerView{display:none}
+body.tv #main{display:none}
+body.tv #tallerView{display:block}
+.back{display:inline-flex;align-items:center;gap:6px;margin:20px 0 0;padding:10px 16px;border-radius:999px;border:1px solid var(--pink);background:#fff;color:var(--wine);font-size:15px;text-decoration:none}
+.tvHead{text-align:center;padding:28px 16px 0}
+.tvHead .T{font-size:clamp(30px,5vw,48px)}
+.tvHead p{margin:0;color:var(--wine);font-family:'Oswald';letter-spacing:.1em;font-size:18px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) minmax(0,1fr);gap:24px;align-items:center;padding:20px 0}
+.row .ph{height:240px}
+.row img,.row video,.row iframe{border:0;aspect-ratio:auto;width:100%;border-radius:16px}
+.row .txt{font-size:17px;line-height:1.75}
+.blk{padding:20px 0}
+@media(max-width:760px){.row{grid-template-columns:minmax(0,1fr);gap:14px}.row .ph{height:200px}.row .side2{order:3}}
+</style>
+<article id="tallerView" aria-live="polite"></article>
+
+<style>
+.visor{position:relative;max-width:820px;margin:0 auto}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;border-radius:16px;scrollbar-width:none;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.pg{flex:0 0 100%;scroll-snap-align:center;display:grid;place-items:center;background:#F7F2F4;border-radius:16px;height:min(68vh,615px)}
+.pg canvas{max-width:100%;max-height:100%;border-radius:6px;box-shadow:0 2px 10px rgba(0,0,0,.08)}.pg .load{color:var(--mute);font-size:14px}.pg img{max-height:100%;width:auto;object-fit:contain;border-radius:10px}
+
+.ctl{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+.ctl button{min-width:44px;min-height:44px;border-radius:999px;border:1px solid #EBD3DC;background:#fff;color:var(--wine);padding:0 16px;font-size:15px}
+.ctl .big{background:var(--wine);color:#fff;border-color:var(--wine)}
+.ctl .n{font-size:14px;color:var(--mute);min-width:80px;text-align:center}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(30,18,24,.92);display:none;flex-direction:column;padding:12px}
+.lb.on{display:flex}
+.lb .stage{flex:1;display:grid;place-items:center;overflow:hidden}
+.lb .stage canvas{max-width:100%;max-height:100%;background:#fff;border-radius:6px}.lb .stage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px}
+.lb .stage .ph{width:min(900px,100%);aspect-ratio:4/3}
+.lb .ctl button{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.lb .ctl .n{color:#fff}
+body.lock{overflow:hidden}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Documento en grande">
+ <div class="stage" id="lbStage"></div>
+ <div class="ctl"><button id="lbPrev" aria-label="Página anterior">‹</button><span class="n" id="lbN"></span><button id="lbNext" aria-label="Página siguiente">›</button><button id="lbX">Cerrar</button></div>
+</div>
+
+<script src="contenido.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+{
+const C=(typeof CONTENIDO!=='undefined'&&CONTENIDO)||{};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const or=(v,ph)=>v&&String(v).trim()?esc(v):`[${esc(ph)}]`;
+const paras=(t,ph)=>t&&t.trim()?t.trim().split(/\n\s*\n/).map(p=>`<p>${esc(p)}</p>`).join(''):`<p class="todo">[${esc(ph)}]</p>`;
+const pic=(src,label,cls)=>src?`<img loading="lazy" src="${esc(src)}" alt="${esc(label)}">`:`<div class="ph ${cls||''}">${esc(label)}</div>`;
+const PDFJS=window.pdfjsLib;
+if(PDFJS)PDFJS.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+
+/* ---------- Inicio ---------- */
+let faltan=false;const chk=v=>{if(!v||!String(v).trim())faltan=true};
+[C.nombreBlog,C.semestre,C.fotoPortada,C.sobreMi&&C.sobreMi.texto].forEach(chk);
+$('hNombre').innerHTML=or(C.nombreBlog,'Nombre del blog');
+if(C.nombreBlog){$('logo').textContent=C.nombreBlog.toUpperCase();document.title=C.nombreBlog+' · '+(C.autora||'')}
+$('hAutora').textContent=(C.autora||'').toUpperCase();
+$('hSub').innerHTML=`Estudiante de ${or(C.semestre,'X')} semestre de Medicina · ${esc(C.universidad||'')}`;
+$('hFig').src=C.figura||'img/figura.webp';
+$('heroImg').innerHTML=C.fotoPortada?`<img src="${esc(C.fotoPortada)}" alt="Foto de portada">`:'<div class="ph">Foto de portada</div>';
+if(C.frase&&C.frase.trim())$('hFrase').textContent=C.frase;else $('hFrase').hidden=true;
+const sm=C.sobreMi||{};
+$('smFoto').innerHTML=sm.foto?`<img src="${esc(sm.foto)}" alt="Foto de ${esc(C.autora||'')}">`:'<div class="ph" style="background:repeating-linear-gradient(135deg,#fff 0 14px,#FFF6F8 14px 28px)">Tu foto</div>';
+$('smTexto').innerHTML=paras(sm.texto,'Tu texto de "Sobre mí"');
+const ce=C.centro||{};
+$('cNombre').textContent=ce.nombre||'';
+$('cFoto').innerHTML=pic(ce.foto,'Foto de '+(ce.nombre||'el centro'),'sage');
+$('cTexto').innerHTML=paras(ce.texto,'Texto sobre el centro, si me lo das');
+const people=(arr,alt)=>(arr||[]).map((p,i)=>`<div class="person">${pic(p.foto,'Foto',(i%2)^alt?'sage':'')}<h3>${or(p.nombre,'Dr./Dra. Nombre')}</h3><p>${or(p.cargo,'Cargo')}</p></div>`).join('');
+$('preceptores').innerHTML=people(C.preceptores,0);
+$('profesores').innerHTML=people(C.profesores,1);
+
+/* ---------- Visor de PDF ---------- */
+const DEMO=3;let VID=0;
+const visor=(pdf,label)=>{
+ const ph=Array.from({length:DEMO},(_,i)=>`<div class="pg ph">Aquí irá: ${esc(label)}<br>página ${i+1}</div>`).join('');
+ const first=pdf?`<div class="pg"><span class="load">Cargando…</span></div>`:ph;
+ return `<div class="visor" data-id="v${VID++}" data-label="${esc(label)}" data-pdf="${esc(pdf||'')}"><div class="track" tabindex="0" aria-label="${esc(label)}">${first}</div>
+ <div class="ctl"><button class="pv" aria-label="Página anterior">‹</button><span class="n">1 / ${pdf?'…':DEMO}</span><button class="nx" aria-label="Página siguiente">›</button><button class="big">Ver en grande</button></div></div>`;
+};
+const docs={};
+const getDoc=url=>docs[url]||(docs[url]=PDFJS?PDFJS.getDocument(url).promise:Promise.reject(new Error('sin pdf.js')));
+async function drawPage(doc,i,box,canvas){
+ const page=await doc.getPage(i+1);
+ const v1=page.getViewport({scale:1});
+ const W=Math.max(100,box.clientWidth-16),H=Math.max(100,box.clientHeight-16);
+ const s=Math.min(W/v1.width,H/v1.height);
+ const dpr=Math.min(window.devicePixelRatio||1,2.5);
+ const vp=page.getViewport({scale:s*dpr});
+ canvas.width=vp.width;canvas.height=vp.height;canvas.style.width=(vp.width/dpr)+'px';canvas.style.height=(vp.height/dpr)+'px';
+ await page.render({canvasContext:canvas.getContext('2d'),viewport:vp}).promise;
+}
+async function loadVisor(v){
+ const url=v.dataset.pdf,tr=v.querySelector('.track'),n=v.querySelector('.n');
+ try{
+  const doc=await getDoc(url);
+  v.dataset.pages=doc.numPages;
+  tr.innerHTML=Array.from({length:doc.numPages},(_,i)=>`<div class="pg" data-i="${i}"><span class="load">Página ${i+1}</span></div>`).join('');
+  n.textContent=`1 / ${doc.numPages}`;
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!e.target.dataset.r){e.target.dataset.r=1;const c=document.createElement('canvas');c.setAttribute('aria-label',`${v.dataset.label}, página ${+e.target.dataset.i+1}`);drawPage(doc,+e.target.dataset.i,e.target,c).then(()=>{e.target.innerHTML='';e.target.appendChild(c)}).catch(()=>{e.target.innerHTML='<span class="load">No se pudo mostrar esta página</span>'})}}),{root:tr,rootMargin:'0px 100% 0px 100%'});
+  tr.querySelectorAll('.pg').forEach(p=>io.observe(p));
+ }catch(err){tr.innerHTML=`<div class="pg"><span class="load">No se pudo abrir el PDF. <a href="${esc(url)}">Abrirlo aparte</a></span></div>`;n.textContent='';}
+}
+const lazy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){lazy.unobserve(e.target);loadVisor(e.target)}}),{rootMargin:'400px 0px'});
+
+/* ---------- Videos ---------- */
+const video=(url,label)=>{
+ if(!url)return `<div class="ph">Aquí irá el video</div>`;
+ const d=url.match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?id=)([\w-]+)/);
+ if(d)return `<iframe src="https://drive.google.com/file/d/${esc(d[1])}/preview" title="${esc(label)}" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>`;
+ const y=url.match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/);
+ if(y)return `<iframe src="https://www.youtube-nocookie.com/embed/${esc(y[1])}" title="${esc(label)}" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
+ return `<video controls preload="metadata" playsinline src="${esc(url)}"></video>`;
+};
+
+/* ---------- Clases ---------- */
+const chev='<span class="chev" aria-hidden="true">⌄</span>';
+$('semanas').innerHTML=(C.semanas||[]).map(w=>`<details class="wk"><summary>${esc(w.titulo)}${chev}</summary><div class="inner">${
+ (w.clases||[]).length?w.clases.map((c,i)=>`<details class="cl"><summary>${or(c.titulo,'Clase '+(i+1))}${chev}</summary><div class="inner">${visor(c.pdf,c.titulo||('Clase '+(i+1)))}</div></details>`).join(''):'<p class="empty">Pronto subiré las clases de esta semana.</p>'
+}</div></details>`).join('');
+
+/* ---------- Talleres ---------- */
+const T=C.talleres||[];
+$('tallerCards').innerHTML=T.map((t,i)=>`<a class="card" href="#${esc(t.id)}">${or(t.titulo,'Título del taller '+(i+1))}</a>`).join('');
+const media=(src,alt,cls)=>{if(!src)return `<div class="ph ${cls||''}">Foto o video</div>`;if(/drive\.google|youtu/.test(src)||/\.(mp4|webm)$/i.test(src))return video(src,alt);return `<img loading="lazy" src="${esc(src)}" alt="${esc(alt)}">`};
+const renderTaller=t=>{
+ const nm=t.titulo||'Taller';
+ $('tallerView').innerHTML=`<div class="wrap"><a class="back" href="#talleres">‹ Volver a talleres</a></div>
+ <header class="tvHead"><h1 class="T">${or(t.titulo,'Título del taller')}</h1><div class="bar"></div><p>${or(t.profesor,'Profesor')}</p></header>
+ <div class="wrap">${(t.bloques||[]).map(b=>{
+  if(b.tipo==='fila')return `<div class="row"><div>${media(b.izq,nm)}</div><div class="txt">${paras(b.texto,'Texto del taller')}</div><div class="side2">${media(b.der,nm,'sage')}</div></div>`;
+  if(b.tipo==='pdf')return `<div class="blk doc"><h3>${esc(b.titulo||'Presentación')}</h3>${visor(b.pdf,b.titulo||nm)}</div>`;
+  if(b.tipo==='video')return `<div class="blk doc"><h3>${esc(b.titulo||'Video')}</h3><div class="vid">${video(b.video,b.titulo||nm)}</div></div>`;
+  return '';
+ }).join('')}<div style="text-align:center;padding:20px 0 60px"><a class="back" href="#talleres">‹ Volver a talleres</a></div></div>`;
+ bindVisors($('tallerView'));
+};
+
+/* ---------- Rotación, Multimedia, Trabajos ---------- */
+const docList=arr=>(arr||[]).map(d=>`<div class="doc"><h3>${esc(d.titulo)}</h3>${visor(d.pdf,d.titulo)}</div>`).join('');
+$('rotDocs').innerHTML=docList(C.rotacion);
+$('trab').innerHTML=docList(C.trabajos);
+$('multi').innerHTML=(C.multimedia||[]).map(m=>`<div class="doc"><h3>${esc(m.titulo)}</h3><div class="vids">${
+ (m.videos||[]).length?m.videos.map(v=>`<div class="vid">${video(v.video,v.titulo||m.titulo)}<p>${esc(v.titulo||'')}</p></div>`).join(''):`<div class="vid"><div class="ph">Aquí irán los videos de ${esc(m.titulo.toLowerCase())}</div></div>`
+}</div></div>`).join('');
+(C.ocultas||[]).forEach(s=>{const el=$(s);if(el)el.hidden=true;const a=document.querySelector(`.menu a[data-s="${s}"]`);if(a)a.hidden=true});
+if(faltan)$('note').hidden=false;
+
+/* ---------- Ver en grande ---------- */
+const lb={v:null,i:0,n:0,tok:0};
+const lbDraw=async()=>{
+ const st=$('lbStage'),v=lb.v,tok=++lb.tok;$('lbN').textContent=`${lb.i+1} / ${lb.n}`;
+ if(!v.dataset.pdf){st.innerHTML=`<div class="ph">Aquí irá: ${esc(v.dataset.label)}<br>página ${lb.i+1}</div>`;return}
+ st.innerHTML='<span class="load" style="color:#fff">Cargando…</span>';
+ try{const doc=await getDoc(v.dataset.pdf);const c=document.createElement('canvas');const box=document.createElement('div');box.style.cssText='position:absolute;inset:12px 12px 80px';document.body.appendChild(box);await drawPage(doc,lb.i,box,c);box.remove();if(tok===lb.tok){st.innerHTML='';st.appendChild(c)}}catch(e){st.innerHTML='<span class="load" style="color:#fff">No se pudo mostrar esta página</span>'}
+};
+const lbOpen=(v,i)=>{lb.v=v;lb.n=+(v.dataset.pages||DEMO);lb.i=Math.min(i,lb.n-1);lbDraw();$('lb').classList.add('on');document.body.classList.add('lock');$('lbX').focus()};
+const lbClose=()=>{$('lb').classList.remove('on');document.body.classList.remove('lock')};
+$('lbPrev').onclick=()=>{lb.i=(lb.i-1+lb.n)%lb.n;lbDraw()};
+$('lbNext').onclick=()=>{lb.i=(lb.i+1)%lb.n;lbDraw()};
+$('lbX').onclick=lbClose;
+$('lb').addEventListener('click',e=>{if(e.target.id==='lb'||e.target.id==='lbStage')lbClose()});
+document.addEventListener('keydown',e=>{if(!$('lb').classList.contains('on'))return;if(e.key==='Escape')lbClose();if(e.key==='ArrowLeft')$('lbPrev').click();if(e.key==='ArrowRight')$('lbNext').click()});
+
+function bindVisors(root){
+ root.querySelectorAll('.visor:not([data-b])').forEach(v=>{
+  v.dataset.b=1;
+  const tr=v.querySelector('.track'),n=v.querySelector('.n');
+  const tot=()=>tr.children.length;
+  const cur=()=>Math.round(tr.scrollLeft/Math.max(1,tr.clientWidth+12));
+  const go=i=>{i=Math.max(0,Math.min(tot()-1,i));tr.scrollTo({left:i*(tr.clientWidth+12),behavior:'smooth'})};
+  tr.addEventListener('scroll',()=>{n.textContent=`${cur()+1} / ${tot()}`},{passive:true});
+  v.querySelector('.pv').onclick=()=>go(cur()-1);
+  v.querySelector('.nx').onclick=()=>go(cur()+1);
+  tr.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();go(cur()-1)}if(e.key==='ArrowRight'){e.preventDefault();go(cur()+1)}});
+  v.querySelector('.big').onclick=()=>lbOpen(v,cur());
+  if(v.dataset.pdf)lazy.observe(v);
+ });
+}
+bindVisors(document);
+
+/* ---------- Navegación ---------- */
+const route=()=>{
+ const h=decodeURIComponent(location.hash.slice(1));
+ const t=T.find(x=>x.id===h);
+ if(t){renderTaller(t);document.body.classList.add('tv');window.scrollTo(0,0);setOn('talleres');return}
+ const was=document.body.classList.contains('tv');
+ document.body.classList.remove('tv');
+ if(was&&h){const el=$(h);if(el)requestAnimationFrame(()=>el.scrollIntoView())}
+};
+const links=[...document.querySelectorAll('.menu a')];
+function setOn(s){links.forEach(a=>{const on=a.dataset.s===s;a.classList.toggle('on',on);if(on){const m=$('menu');const l=a.offsetLeft-m.offsetLeft;if(l<m.scrollLeft||l+a.offsetWidth>m.scrollLeft+m.clientWidth)m.scrollTo({left:l-12,behavior:'smooth'})}})}
+const spy=new IntersectionObserver(es=>{if(document.body.classList.contains('tv'))return;es.forEach(e=>{if(e.isIntersecting)setOn(e.target.dataset.s)})},{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section.sec').forEach(s=>spy.observe(s));
+window.addEventListener('hashchange',route);
+route();setOn('inicio');
+}
+</script>
+</body>
+</html>
