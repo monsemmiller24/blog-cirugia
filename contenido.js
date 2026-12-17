@@ -68,17 +68,25 @@ const CONTENIDO = {
        { tipo: 'pdf',  titulo: 'Presentación', pdf: 'pdf/talleres/taller-1.pdf' }
        { tipo: 'video', titulo: 'Video', video: 'https://drive.google.com/file/d/.../view' }      */
   talleres: [
-    { id: 'taller-1', titulo: '', profesor: '', bloques: [
-      { tipo: 'fila', izq: '', texto: '', der: '' },
+    { id: 'taller-suturas', titulo: 'Suturas quirúrgicas', profesor: 'Dra. Debbie Wong', bloques: [
       { tipo: 'fila', izq: '', texto: '', der: '' },
       { tipo: 'pdf', titulo: 'Presentación', pdf: '' },
       { tipo: 'video', titulo: 'Video del taller', video: '' }
     ]},
-    { id: 'taller-2', titulo: '', profesor: '', bloques: [
-      { tipo: 'fila', izq: '', texto: '', der: '' }
+    { id: 'taller-rcp-bls', titulo: 'RCP y BLS', profesor: '', bloques: [
+      { tipo: 'fila', izq: '', texto: '', der: '' },
+      { tipo: 'pdf', titulo: 'Presentación', pdf: '' },
+      { tipo: 'video', titulo: 'Video del taller', video: '' }
     ]},
-    { id: 'taller-3', titulo: '', profesor: '', bloques: [
-      { tipo: 'fila', izq: '', texto: '', der: '' }
+    { id: 'taller-usg', titulo: 'USG', profesor: 'Dr. Gerardo Victoria', bloques: [
+      { tipo: 'fila', izq: '', texto: '', der: '' },
+      { tipo: 'pdf', titulo: 'Presentación', pdf: '' },
+      { tipo: 'video', titulo: 'Video del taller', video: '' }
+    ]},
+    { id: 'taller-imagenologia', titulo: 'Imagenología para cirugía', profesor: 'Dra. Elba García', bloques: [
+      { tipo: 'fila', izq: '', texto: '', der: '' },
+      { tipo: 'pdf', titulo: 'Presentación', pdf: '' },
+      { tipo: 'video', titulo: 'Video del taller', video: '' }
     ]}
   ],
 
