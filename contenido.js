@@ -46,13 +46,19 @@ const CONTENIDO = {
   /* ---------- CLASES (por semana) ---------- */
   semanas: [
     { titulo: 'Semana 1', clases: [
-      { titulo: '', pdf: '' },   // p. ej. { titulo: 'Abdomen agudo', pdf: 'pdf/clases/semana-1/abdomen-agudo.pdf' }
-      { titulo: '', pdf: '' },
-      { titulo: '', pdf: '' }
+      { titulo: 'Complicaciones en cirugía', pdf: 'pdf/clases/semana-1/complicaciones-en-cirugia.pdf' },
+      { titulo: 'ERAS y nutrición en cirugía', pdf: 'pdf/clases/semana-1/eras-y-nutricion.pdf' },
+      { titulo: 'Cicatrización de las heridas, diéresis y síntesis', pdf: 'pdf/clases/semana-1/cicatrizacion-dieresis-sintesis.pdf' },
+      { titulo: 'Infecciones en cirugía', pdf: 'pdf/clases/semana-1/infecciones-en-cirugia.pdf' },
+      { titulo: 'Líquidos y electrolitos', pdf: 'pdf/clases/semana-1/liquidos-y-electrolitos.pdf' },
+      { titulo: 'Trauma: respuesta metabólica', pdf: 'pdf/clases/semana-1/trauma-respuesta-metabolica.pdf' }
     ]},
     { titulo: 'Semana 2', clases: [
-      { titulo: '', pdf: '' },
-      { titulo: '', pdf: '' }
+      { titulo: 'Clase especial: Síndrome aórtico agudo', pdf: 'pdf/clases/semana-2/especial-sindrome-aortico-agudo.pdf' },
+      { titulo: 'Cirugía menor y ambulatoria', pdf: 'pdf/clases/semana-2/cirugia-menor-y-ambulatoria.pdf' },
+      { titulo: 'Trauma abdominal y pélvico', pdf: 'pdf/clases/semana-2/trauma-abdominal-y-pelvico.pdf' },
+      { titulo: 'Trauma craneoencefálico', pdf: 'pdf/clases/semana-2/trauma-craneoencefalico.pdf' },
+      { titulo: 'Cáncer gástrico y tumores intestinales', pdf: 'pdf/clases/semana-2/cancer-gastrico-y-tumores-intestinales.pdf' }
     ]}
   ],
 
