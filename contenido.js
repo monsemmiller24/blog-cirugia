@@ -65,7 +65,17 @@ Aquí encontrarás mis resúmenes, mis talleres y mis recuerdos de esta etapa. A
       { titulo: 'Cirugía menor y ambulatoria', pdf: 'pdf/clases/semana-2/cirugia-menor-y-ambulatoria.pdf' },
       { titulo: 'Trauma abdominal y pélvico', pdf: 'pdf/clases/semana-2/trauma-abdominal-y-pelvico.pdf' },
       { titulo: 'Trauma craneoencefálico', pdf: 'pdf/clases/semana-2/trauma-craneoencefalico.pdf' },
-      { titulo: 'Cáncer gástrico y tumores intestinales', pdf: 'pdf/clases/semana-2/cancer-gastrico-y-tumores-intestinales.pdf' }
+      { titulo: 'Cáncer gástrico y tumores intestinales', pdf: 'pdf/clases/semana-2/cancer-gastrico-y-tumores-intestinales.pdf' },
+      { titulo: 'Clase especial: Manejo intensivo del paciente politraumatizado', pdf: 'pdf/clases/semana-2/especial-paciente-politraumatizado.pdf' },
+      { titulo: 'Curación y desbridamiento de heridas', pdf: 'pdf/clases/semana-2/curacion-y-desbridamiento-de-heridas.pdf' },
+      { titulo: 'Trauma torácico', pdf: 'pdf/clases/semana-2/trauma-toracico.pdf' },
+      { titulo: 'Clase especial: Accesos vasculares', pdf: 'pdf/clases/semana-2/especial-accesos-vasculares.pdf' }
+    ]},
+    { titulo: 'Semana 3', clases: [
+      { titulo: 'Patologías biliares', pdf: 'pdf/clases/semana-3/patologias-biliares.pdf' },
+      { titulo: 'Respuesta sistemática a la lesión y apoyo metabólico', pdf: 'pdf/clases/semana-3/respuesta-sistematica-y-apoyo-metabolico.pdf' },
+      { titulo: 'Paciente quirúrgico crítico (UCI)', pdf: 'pdf/clases/semana-3/paciente-quirurgico-critico-uci.pdf' },
+      { titulo: 'Prioridades en trauma, vía aérea y shock', pdf: 'pdf/clases/semana-3/prioridades-en-trauma-via-aerea-y-shock.pdf' }
     ]}
   ],
 
