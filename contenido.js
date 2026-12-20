@@ -13,35 +13,38 @@
 const CONTENIDO = {
 
   /* ---------- INICIO ---------- */
-  nombreBlog: '',            // nombre del blog
+  nombreBlog: 'Notes from the OR',            // nombre del blog
   autora: 'Monserrat Miller',
   semestre: '',              // p. ej. 'X'
   universidad: 'Universidad de Panamá',
   frase: '',                 // frase de la franja verde (vacía = se esconde la franja)
-  fotoPortada: '',           // p. ej. 'img/portada.jpg'
+  fotoPortada: 'img/web/portada.jpg',
   figura: 'img/figura.webp',
 
   sobreMi: {
-    foto: '',                // p. ej. 'img/sobre-mi.jpg'
+    foto: 'img/web/sobre-mi.jpg',
     texto: ''                // separa párrafos con una línea en blanco
   },
 
   centro: {
     nombre: 'The Panama Clinic',
-    foto: '',                // p. ej. 'img/panama-clinic.jpg'
-    texto: ''
+    foto: 'img/web/panama-clinic.jpg',
+    texto: 'The Panama Clinic es un hospital privado ubicado en Punta Paitilla, Ciudad de Panamá. Su creación surgió del empresario Theodoro Constantinau. Inició operaciones en enero de 2020 y realizó su inauguración formal el 21 de mayo de 2021, consolidándose como una institución hospitalaria moderna, con tecnología avanzada y atención médica especializada.'
   },
 
   preceptores: [
-    { nombre: '', cargo: '', foto: '' },
-    { nombre: '', cargo: '', foto: '' }
+    { nombre: 'Dr. Pablo Durán', cargo: 'Cirujano general · Cirugía oncológica', foto: 'img/web/pablo-duran.jpg' },
+    { nombre: 'Dra. Debbie Wong', cargo: 'Cirugía general · Cirugía bariátrica y metabólica', foto: 'img/web/debbie-wong.jpg' }
   ],
 
-  profesores: [
-    { nombre: '', cargo: '', foto: '' },
-    { nombre: '', cargo: '', foto: '' },
-    { nombre: '', cargo: '', foto: '' }
-  ],
+  /* principal: va al centro y más grande; asistentes: debajo, más pequeños */
+  profesores: {
+    principal: { nombre: 'Dr. Gerardo Victoria', cargo: 'Cirujano cardiovascular y cirugía torácica · Catedrático de Cirugía', foto: 'img/web/gerardo-victoria.jpg' },
+    asistentes: [
+      { nombre: 'Dr. Ricardo Gollini', cargo: '', foto: 'img/web/ricardo-gollini.jpg' },
+      { nombre: 'Dr. Giacomo Zillipo', cargo: '', foto: 'img/web/giacomo-zillipo.jpg' }
+    ]
+  },
 
   /* ---------- CLASES (por semana) ---------- */
   semanas: [

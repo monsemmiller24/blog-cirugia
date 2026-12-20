@@ -72,7 +72,7 @@ button{font:inherit;cursor:pointer}
 @media(max-width:600px){.box img{right:-8px}}
 .about{background:var(--pink2)}
 .about .in,.place .in{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:36px;align-items:center;padding-block:40px}
-#smFoto>*{height:420px;width:100%;object-fit:cover;border-radius:18px}.about .ph{height:420px;background:repeating-linear-gradient(135deg,#fff 0 14px,#FFF6F8 14px 28px)}
+#smFoto>*{height:480px;width:100%;object-fit:cover;object-position:50% 20%;border-radius:18px}.about .ph{height:420px;background:repeating-linear-gradient(135deg,#fff 0 14px,#FFF6F8 14px 28px)}
 .place .in{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
 #cFoto>*{height:320px;width:100%;object-fit:cover;border-radius:18px}
 .kick{font-size:13px;letter-spacing:.14em;color:var(--sageInk);margin-bottom:6px}
@@ -81,7 +81,17 @@ button{font:inherit;cursor:pointer}
 .person .ph,.person img{height:260px;width:100%;object-fit:cover;border-radius:18px}
 .person h3{font-family:'Oswald';font-weight:500;font-size:19px;letter-spacing:.04em;color:var(--wine);margin:12px 0 0}
 .person p{margin:0;color:var(--mute);font-size:14px}
-@media(max-width:700px){.about .in,.place .in{grid-template-columns:minmax(0,1fr);gap:20px}#smFoto>*{height:420px;width:100%;object-fit:cover;border-radius:18px}#smFoto>*{height:360px}.people{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.person .ph,.person img{height:180px}.person h3{font-size:16px}}
+.person img{object-position:50% 15%}
+.lead{display:flex;justify-content:center;padding-top:32px}
+.person.big{width:min(340px,100%)}
+.person.big .ph,.person.big img{height:420px}
+.person.big h3{font-size:24px}
+.person.big p{font-size:15px;max-width:300px;margin:4px auto 0}
+.subt{font-family:'Pacifico';font-weight:400;font-size:24px;color:var(--wine);text-align:center;margin:40px 0 0}
+.people.small{grid-template-columns:repeat(auto-fit,minmax(160px,200px));padding-top:18px}
+.people.small .ph,.people.small img{height:220px}
+.people.small h3{font-size:17px}
+@media(max-width:700px){.about .in,.place .in{grid-template-columns:minmax(0,1fr);gap:20px}#smFoto>*{height:420px;width:100%;object-fit:cover;border-radius:18px}#smFoto>*{height:360px}.people{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.person .ph,.person img{height:180px}.person h3{font-size:16px}.person.big .ph,.person.big img{height:360px}.people.small{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section id="inicio" class="sec" data-s="inicio">
  <div class="hero"><div id="heroImg"></div>
@@ -230,7 +240,12 @@ $('cFoto').innerHTML=pic(ce.foto,'Foto de '+(ce.nombre||'el centro'),'sage');
 $('cTexto').innerHTML=paras(ce.texto,'Texto sobre el centro, si me lo das');
 const people=(arr,alt)=>(arr||[]).map((p,i)=>`<div class="person">${pic(p.foto,'Foto',(i%2)^alt?'sage':'')}<h3>${or(p.nombre,'Dr./Dra. Nombre')}</h3><p>${or(p.cargo,'Cargo')}</p></div>`).join('');
 $('preceptores').innerHTML=people(C.preceptores,0);
-$('profesores').innerHTML=people(C.profesores,1);
+const PR=C.profesores||{};
+if(Array.isArray(PR)){$('profesores').innerHTML=people(PR,1)}else{
+ const pp=PR.principal;
+ $('profesores').outerHTML=`<div class="lead">${pp?`<div class="person big">${pic(pp.foto,'Foto','sage')}<h3>${or(pp.nombre,'Dr./Dra. Nombre')}</h3><p>${or(pp.cargo,'Cargo')}</p></div>`:''}</div>
+ ${(PR.asistentes||[]).length?`<h3 class="subt">Asistentes</h3><div class="people small">${PR.asistentes.map((a,i)=>`<div class="person">${pic(a.foto,'Foto',i%2?'sage':'')}<h3>${or(a.nombre,'Dr./Dra. Nombre')}</h3>${a.cargo?`<p>${esc(a.cargo)}</p>`:''}</div>`).join('')}</div>`:''}`;
+}
 
 /* ---------- Visor de PDF ---------- */
 const DEMO=3;let VID=0;
