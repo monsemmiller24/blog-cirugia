@@ -97,7 +97,10 @@ Aquí encontrarás mis resúmenes, mis talleres y mis recuerdos de esta etapa. A
     ]}
   ],
 
-  /* ---------- ROTACIÓN ---------- */
+  /* ---------- ROTACIÓN ----------
+     En vez de pdf se puede usar una presentación de Canva:
+       { titulo: '...', canva: 'https://www.canva.com/design/XXXX/view', formato: 'vertical' }
+     formato: 'horizontal' (16:9), 'vertical' o 'cuadrado'                                        */
   rotacion: [
     { titulo: 'Bitácora individual', pdf: '' },
     { titulo: 'Bitácora grupal', pdf: '' },
