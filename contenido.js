@@ -103,7 +103,7 @@ Aquí encontrarás mis resúmenes, mis talleres y mis recuerdos de esta etapa. A
      formato: 'horizontal' (16:9), 'vertical' o 'cuadrado'                                        */
   rotacion: [
     { titulo: 'Bitácora individual', pdf: '' },
-    { titulo: 'Bitácora grupal', canva: 'https://www.canva.com/design/DAHX_1UCz1Y/view', formato: 'vertical' },
+    { titulo: 'Bitácora grupal', canva: 'https://www.canva.com/design/DAHeP1LGhrI/ylG4ZyXBaskMt984SfZHpw/watch', formato: 'vertical' },
     { titulo: 'Collage', pdf: '' }
   ],
 

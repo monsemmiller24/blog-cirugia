@@ -316,7 +316,7 @@ const renderTaller=t=>{
 };
 
 /* ---------- Rotación, Multimedia, Trabajos ---------- */
-const canvaId=u=>{const m=String(u||'').match(/canva\.com\/design\/([\w-]+)/);return m&&m[1]};
+const canvaId=u=>{const m=String(u||'').match(/canva\.com\/design\/([\w-]+)(?:\/([\w-]{12,}))?/);return m&&(m[2]&&!/^(view|edit|watch)$/.test(m[2])?m[1]+'/'+m[2]:m[1])};
 const canva=(d)=>{const id=canvaId(d.canva);if(!id)return `<p class="empty">Enlace de Canva no válido</p>`;
  const ar=d.formato==='vertical'?'3 / 4':d.formato==='cuadrado'?'1 / 1':'16 / 9';
  return `<div class="cv" style="aspect-ratio:${ar}"><iframe loading="lazy" src="https://www.canva.com/design/${esc(id)}/view?embed" title="${esc(d.titulo)}" allow="fullscreen" allowfullscreen></iframe></div>
