@@ -15,7 +15,7 @@ const CONTENIDO = {
   /* ---------- INICIO ---------- */
   nombreBlog: 'Notes from the OR',            // nombre del blog
   autora: 'Monserrat Miller',
-  semestre: '',              // p. ej. 'X'
+  semestre: 'X',
   universidad: 'Universidad de Panamá',
   frase: '',                 // frase de la franja verde (vacía = se esconde la franja)
   fotoPortada: 'img/web/portada.jpg',
@@ -23,7 +23,11 @@ const CONTENIDO = {
 
   sobreMi: {
     foto: 'img/web/sobre-mi.jpg',
-    texto: ''                // separa párrafos con una línea en blanco
+    texto: `¡Hola! Soy Monserrat Miller, estudiante de X semestre de Medicina en la Facultad de Medicina de la Universidad de Panamá. Este blog reúne mi experiencia durante la rotación de Cirugía en The Panama Clinic: las clases, los talleres, las horas en el quirófano y todo lo que fui aprendiendo en el camino.
+
+Fue una experiencia enriquecedora que me permitió llevar la teoría a la práctica, ver de cerca el trabajo en equipo dentro del quirófano y descubrir la disciplina, la precisión y la humanidad que exige la cirugía. Quiero agradecer especialmente a la Dra. Debbie Wong y al Dr. Pablo Durán por acompañarme en este camino, por su paciencia, por sus enseñanzas y por inspirarme a dar siempre lo mejor de mí.
+
+Aquí encontrarás mis resúmenes, mis talleres y mis recuerdos de esta etapa. Así que lávate las manos, ponte los guantes y entra conmigo: estas son mis notes from the OR.`
   },
 
   centro: {
