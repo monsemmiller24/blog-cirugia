@@ -18,7 +18,7 @@ const CONTENIDO = {
   semestre: 'X',
   universidad: 'Universidad de Panamá',
   frase: '',                 // frase de la franja verde (vacía = se esconde la franja)
-  fotoPortada: 'img/web/portada.jpg',
+  fotoPortada: 'img/web/portada-horizontal.jpg',
   figura: 'img/figura.webp',
 
   sobreMi: {
