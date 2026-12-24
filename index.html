@@ -61,7 +61,7 @@ button{font:inherit;cursor:pointer}
 <main id="main">
 
 <style>
-.hero{--iw:min(100vw,calc((100vh - 60px) * 1.428));position:relative;display:block!important;padding:0!important;background:#2a1d23;min-height:0!important;overflow:hidden}
+.hero{--iw:min(100vw,calc((100vh - 60px) * 1.428));position:relative;display:block!important;padding:0!important;background:var(--pink);min-height:0!important;overflow:hidden}
 .hero>#heroImg{position:relative!important;inset:auto!important;width:100%;height:calc(var(--iw) / 1.428);overflow:hidden}
 .hero>#heroImg>img.hbg{position:absolute;inset:-40px;width:calc(100% + 80px)!important;height:calc(100% + 80px)!important;object-fit:cover;filter:blur(30px) brightness(.6);transform:none}
 .hero>#heroImg>img.hfg{width:100%!important;height:100%!important;object-fit:contain!important;object-position:50% 50%;position:relative;z-index:1}
@@ -267,7 +267,7 @@ if(C.nombreBlog){$('logo').textContent=C.nombreBlog.toUpperCase();document.title
 $('hAutora').textContent=(C.autora||'').toUpperCase();
 $('hSub').innerHTML=`Estudiante de ${or(C.semestre,'X')} semestre de Medicina · ${esc(C.universidad||'')}`;
 $('hFig').src=C.figura||'img/figura.webp';
-$('heroImg').innerHTML=C.fotoPortada?`<img class="hbg" src="${esc(C.fotoPortada)}" alt="" aria-hidden="true"><img class="hfg" src="${esc(C.fotoPortada)}" alt="Foto de portada">`:'<div class="ph">Foto de portada</div>';
+$('heroImg').innerHTML=C.fotoPortada?`<img class="hfg" src="${esc(C.fotoPortada)}" alt="Foto de portada">`:'<div class="ph">Foto de portada</div>';
 if(C.frase&&C.frase.trim())$('hFrase').textContent=C.frase;else $('hFrase').hidden=true;
 const sm=C.sobreMi||{};
 $('smFoto').innerHTML=sm.foto?`<img src="${esc(sm.foto)}" alt="Foto de ${esc(C.autora||'')}">`:'<div class="ph" style="background:repeating-linear-gradient(135deg,#fff 0 14px,#FFF6F8 14px 28px)">Tu foto</div>';
