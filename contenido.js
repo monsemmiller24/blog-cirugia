@@ -197,7 +197,7 @@ Aquí encontrarás mis resúmenes, mis talleres y mis recuerdos de esta etapa. A
 
   /* ---------- WEBINAR ---------- */
   webinar: [
-    { titulo: '', video: 'https://youtu.be/pUUrc2cLA-U' }
+    { titulo: 'Cirugía fetal: avances actuales en el tratamiento intrauterino', video: 'https://youtu.be/pUUrc2cLA-U' }
   ],
 
   /* Secciones escondidas del menú y de la página */
