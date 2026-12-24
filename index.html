@@ -326,8 +326,9 @@ const renderTaller=t=>{
 /* ---------- Rotación, Multimedia, Trabajos ---------- */
 const canvaId=u=>{const m=String(u||'').match(/canva\.com\/design\/([\w-]+)(?:\/([\w-]{12,}))?/);return m&&(m[2]&&!/^(view|edit|watch)$/.test(m[2])?m[1]+'/'+m[2]:m[1])};
 const canva=(d)=>{const id=canvaId(d.canva);if(!id)return `<p class="empty">Enlace de Canva no válido</p>`;
- const R={vertical:[3,4],carta:[17,22],cuadrado:[1,1]}[d.formato]||[16,9];
- const src=`https://www.canva.com/design/${id}/${id.includes('/')?'watch':'view'}?embed`;
+ const R={vertical:[3,4],carta:[17,22],a4:[70,99],cuadrado:[1,1]}[d.formato]||[16,9];
+ const verb=/\/watch/.test(d.canva)?'watch':'view';
+ const src=`https://www.canva.com/design/${id}/${verb}?embed`;
  return `<div class="cv" style="aspect-ratio:${R[0]} / ${R[1]};width:min(100%,820px,calc(80vh * ${R[0]} / ${R[1]}))"><iframe loading="lazy" src="${esc(src)}" title="${esc(d.titulo)}" allow="fullscreen" allowfullscreen></iframe></div>
  <div class="ctl"><a class="big" href="${esc(d.canva)}" target="_blank" rel="noopener">Abrir en Canva</a></div>`};
 const docList=arr=>(arr||[]).map(d=>`<div class="doc"><h3>${esc(d.titulo)}</h3>${d.canva?canva(d):visor(d.pdf,d.titulo)}</div>`).join('');

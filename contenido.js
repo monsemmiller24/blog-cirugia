@@ -163,9 +163,9 @@ Aquí encontrarás mis resúmenes, mis talleres y mis recuerdos de esta etapa. A
   /* ---------- ROTACIÓN ----------
      En vez de pdf se puede usar una presentación de Canva:
        { titulo: '...', canva: 'https://www.canva.com/design/XXXX/view', formato: 'vertical' }
-     formato: 'horizontal' (16:9), 'vertical' (3:4), 'carta' (hoja carta) o 'cuadrado'                                        */
+     formato: 'horizontal' (16:9), 'vertical' (3:4), 'carta' (hoja carta), 'a4' (hoja A4) o 'cuadrado'                                        */
   rotacion: [
-    { titulo: 'Bitácora individual', pdf: '' },
+    { titulo: 'Bitácora individual', canva: 'https://www.canva.com/design/DAHdM54bjE8/h2FbyueFA5BRt4z6zqBpjA/view', formato: 'a4' },
     { titulo: 'Bitácora grupal', canva: 'https://www.canva.com/design/DAHeP1LGhrI/a--S_BPLOcPrBJehi4ImUQ/watch', formato: 'carta' },
     { titulo: 'Collage', pdf: '' }
   ],
