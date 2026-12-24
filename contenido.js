@@ -138,25 +138,17 @@ Aquí encontrarás mis resúmenes, mis talleres y mis recuerdos de esta etapa. A
        { tipo: 'pdf',  titulo: 'Presentación', pdf: 'pdf/talleres/taller-1.pdf' }
        { tipo: 'video', titulo: 'Video', video: 'https://drive.google.com/file/d/.../view' }      */
   talleres: [
-    { id: 'taller-suturas', titulo: 'Suturas quirúrgicas', profesor: 'Dra. Debbie Wong', bloques: [
-      { tipo: 'fila', izq: '', texto: '', der: '' },
-      { tipo: 'pdf', titulo: 'Presentación', pdf: '' },
-      { tipo: 'video', titulo: 'Video del taller', video: '' }
+    { id: 'taller-suturas', titulo: 'Taller de suturas', profesor: 'Dra. Debbie Wong', bloques: [
+      { tipo: 'fotos', fotos: ['img/web/taller-suturas.jpg'] }
     ]},
-    { id: 'taller-rcp-bls', titulo: 'RCP y BLS', profesor: '', bloques: [
-      { tipo: 'fila', izq: '', texto: '', der: '' },
-      { tipo: 'pdf', titulo: 'Presentación', pdf: '' },
-      { tipo: 'video', titulo: 'Video del taller', video: '' }
+    { id: 'taller-rcp-bls', titulo: 'Taller de RCP/BLS', profesor: 'Dr. Alberto Perdomo', bloques: [
+      { tipo: 'fotos', fotos: ['img/web/taller-rcp-bls.jpg'] }
     ]},
-    { id: 'taller-usg', titulo: 'USG', profesor: 'Dr. Gerardo Victoria', bloques: [
-      { tipo: 'fila', izq: '', texto: '', der: '' },
-      { tipo: 'pdf', titulo: 'Presentación', pdf: '' },
-      { tipo: 'video', titulo: 'Video del taller', video: '' }
+    { id: 'taller-usg', titulo: 'Taller de USG', profesor: 'Dr. Gerardo Victoria', bloques: [
+      { tipo: 'fotos', fotos: ['img/web/taller-usg-1.jpg', 'img/web/taller-usg-2.jpg'] }
     ]},
-    { id: 'taller-imagenologia', titulo: 'Imagenología para cirugía', profesor: 'Dra. Elba García', bloques: [
-      { tipo: 'fila', izq: '', texto: '', der: '' },
-      { tipo: 'pdf', titulo: 'Presentación', pdf: '' },
-      { tipo: 'video', titulo: 'Video del taller', video: '' }
+    { id: 'taller-imagenologia', titulo: 'Taller de imagenología para cirugía', profesor: 'Dra. Elba García · Virtual', bloques: [
+      { tipo: 'video', titulo: 'Grabación del taller', video: 'https://www.youtube.com/watch?v=-fL_UgS85M0' }
     ]}
   ],
 
@@ -167,19 +159,45 @@ Aquí encontrarás mis resúmenes, mis talleres y mis recuerdos de esta etapa. A
   rotacion: [
     { titulo: 'Bitácora individual', canva: 'https://www.canva.com/design/DAHdM54bjE8/h2FbyueFA5BRt4z6zqBpjA/view', formato: 'a4' },
     { titulo: 'Bitácora grupal', canva: 'https://www.canva.com/design/DAHeP1LGhrI/a--S_BPLOcPrBJehi4ImUQ/watch', formato: 'carta' },
-    { titulo: 'Collage', pdf: '' }
+    { titulo: 'Collage grupal', pdf: 'pdf/rotacion/collage-grupal.pdf' }
   ],
 
   /* ---------- MULTIMEDIA ---------- */
   multimedia: [
-    { titulo: 'Enguantados', videos: [] },        // p. ej. [{ titulo: 'Enguantado cerrado', video: 'https://drive.google.com/file/d/.../view' }]
-    { titulo: 'Lavados de manos', videos: [] }
+    { titulo: 'Lavado de manos', videos: [
+      { titulo: 'Lavado de manos quirúrgico', video: 'https://youtube.com/shorts/HvA7eRsw0PA' }
+    ]},
+    { titulo: 'Enguantados', videos: [
+      { titulo: 'Enguantado cerrado', video: 'https://youtube.com/shorts/JNP-qqw6vyE' },
+      { titulo: 'Enguantado asistido', video: 'https://youtube.com/shorts/tqtUxS1jbYI' },
+      { titulo: 'Enguantado abierto', video: 'https://youtube.com/shorts/ntkIY4IfkcY' }
+    ]},
+    { titulo: 'Fotos', fotos: [
+      'img/web/multimedia-1.jpg', 'img/web/multimedia-2.jpg', 'img/web/multimedia-3.jpg', 'img/web/multimedia-4.jpg',
+      'img/web/multimedia-5.jpg', 'img/web/multimedia-6.jpg', 'img/web/multimedia-7.jpg'
+    ]}
   ],
 
   /* ---------- TRABAJOS ---------- */
   trabajos: [
     { titulo: 'Caso clínico', pdf: 'pdf/trabajos/caso-clinico.pdf' },
     { titulo: 'Póster', pdf: 'pdf/trabajos/poster.pdf' }
+  ],
+
+  /* ---------- CONGRESOS ---------- */
+  congresos: {
+    intro: 'Asistí a:',
+    lista: [
+      { titulo: 'XXX Congreso Centroamericano y del Caribe de Gastroenterología y Endoscopía Digestiva', fotos: [
+        'img/web/congreso-gastro-1.jpg', 'img/web/congreso-gastro-2.jpg', 'img/web/congreso-gastro-3.jpg'
+      ]},
+      { titulo: 'XXIX Jornada Científica' }
+    ]
+  },
+
+  /* ---------- WEBINAR ---------- */
+  webinar: [
+    { titulo: '', video: 'https://youtu.be/pUUrc2cLA-U' }
   ],
 
   /* Secciones escondidas del menú y de la página */

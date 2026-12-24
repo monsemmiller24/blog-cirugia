@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Blog de Cirugía · Monserrat Miller</title>
-<meta name="description" content="Blog personal de cirugía de una estudiante de medicina, organizado como una sola página con menú arriba. Tiene secciones de inicio, clases por semana, talleres, rotación, multimedia y trabajos, con documentos que se pasan como diapositivas. Estilo pastel rosa y verde salvia con títulos grandes y franjas en letra cursiva.">
+<meta name="description" content="Blog personal de cirugía de una estudiante de medicina, organizado como una sola página con menú arriba. Tiene secciones de inicio, clases por semana, talleres, rotación, multimedia, trabajos, congresos y webinar, con documentos que se pasan como diapositivas. Estilo pastel rosa y verde salvia con títulos grandes y franjas en letra cursiva.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5.0.0/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5.0.0/500.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/pacifico@5.0.0/400.css">
@@ -53,7 +53,7 @@ button{font:inherit;cursor:pointer}
 <nav class="nav" aria-label="Secciones">
  <a class="logo" href="#inicio" id="logo">BLOG DE CIRUGÍA</a>
  <div class="menu" id="menu">
-  <a href="#inicio" data-s="inicio">Inicio</a><a href="#clases" data-s="clases">Clases</a><a href="#talleres" data-s="talleres">Talleres</a><a href="#rotacion" data-s="rotacion">Rotación</a><a href="#multimedia" data-s="multimedia">Multimedia</a><a href="#trabajos" data-s="trabajos">Trabajos</a>
+  <a href="#inicio" data-s="inicio">Inicio</a><a href="#clases" data-s="clases">Clases</a><a href="#talleres" data-s="talleres">Talleres</a><a href="#rotacion" data-s="rotacion">Rotación</a><a href="#multimedia" data-s="multimedia">Multimedia</a><a href="#trabajos" data-s="trabajos">Trabajos</a><a href="#congresos" data-s="congresos">Congresos</a><a href="#webinar" data-s="webinar">Webinar</a>
  </div>
 </nav>
 <div class="note" id="note" hidden>Blog en construcción: lo que está entre corchetes se reemplaza con tu información.</div>
@@ -159,6 +159,23 @@ details.cl .chev{background:var(--pink2);width:26px;height:26px;font-size:15px}
 .vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,420px));justify-content:center;gap:16px}
 .vid iframe,.vid video,.vid .ph{border:0;width:100%;aspect-ratio:16/9;border-radius:16px}.vid video,.vid iframe{background:#000}
 .vid p{margin:6px 0 0;font-size:14px;color:var(--mute);text-align:center}
+.vids.vert{grid-template-columns:repeat(auto-fit,minmax(200px,260px))}
+.vid.vert iframe,.vid.vert video{aspect-ratio:9/16}
+.vid.solo{max-width:820px;margin:0 auto}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px 22px;padding:10px 6px}
+.fr{margin:0;background:#fff;padding:10px 10px 14px;border-radius:6px;box-shadow:0 6px 22px rgba(59,42,49,.14);transform:rotate(var(--r,0deg));transition:transform .25s}
+.fr:nth-child(3n+1){--r:-1.6deg}.fr:nth-child(3n+2){--r:1.2deg}.fr:nth-child(3n){--r:-.6deg}
+.fr:hover{transform:rotate(0) translateY(-3px)}
+.fr button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.fr img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px;outline:6px solid var(--pink2);outline-offset:-6px}
+.fr:nth-child(even) img{outline-color:var(--sage)}
+.fr figcaption{font-family:'Pacifico';font-size:15px;color:var(--wine);text-align:center;margin-top:8px}
+.intro{text-align:center;color:var(--mute);margin:24px 0 0;font-size:17px}
+.cg{background:var(--pink2);border-radius:20px;padding:22px clamp(14px,3vw,28px)}
+.cg:nth-child(even){background:var(--sage)}
+.cg h3{font-family:'Oswald';font-weight:500;letter-spacing:.03em;font-size:clamp(20px,3vw,26px);text-transform:uppercase;line-height:1.2;text-align:center;margin:0;background:none;color:var(--ink);padding:0}
+.cg .gal{margin-top:18px}
+@media(max-width:600px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.fr{padding:6px 6px 10px}.fr figcaption{font-size:13px}}
 </style>
 <section id="rotacion" class="sec" data-s="rotacion">
  <div class="sh"><h2 class="T">Rotación</h2><div class="bar"></div></div>
@@ -171,6 +188,14 @@ details.cl .chev{background:var(--pink2);width:26px;height:26px;font-size:15px}
 <section id="trabajos" class="sec" data-s="trabajos">
  <div class="sh"><h2 class="T">Trabajos</h2><div class="bar"></div></div>
  <div class="wrap"><div class="docs" id="trab"></div></div>
+</section>
+<section id="congresos" class="sec" data-s="congresos">
+ <div class="sh"><h2 class="T">Congresos</h2><div class="bar" style="background:var(--sage2)"></div></div>
+ <div class="wrap"><div class="docs" id="congr"></div></div>
+</section>
+<section id="webinar" class="sec" data-s="webinar">
+ <div class="sh"><h2 class="T">Webinar</h2><div class="bar"></div></div>
+ <div class="wrap"><div class="docs" id="webi"></div></div>
 </section>
 </main>
 
@@ -310,6 +335,11 @@ $('semanas').innerHTML=(C.semanas||[]).map(w=>`<details class="wk"><summary>${es
 const T=C.talleres||[];
 $('tallerCards').innerHTML=T.map((t,i)=>`<a class="card" href="#${esc(t.id)}">${or(t.titulo,'Título del taller '+(i+1))}</a>`).join('');
 const media=(src,alt,cls)=>{if(!src)return `<div class="ph ${cls||''}">Foto o video</div>`;if(/drive\.google|youtu/.test(src)||/\.(mp4|webm)$/i.test(src))return video(src,alt);return `<img loading="lazy" src="${esc(src)}" alt="${esc(alt)}">`};
+const GAL=[];
+const gal=(fotos,label)=>{if(!(fotos||[]).length)return '';const g=GAL.length;GAL.push(fotos.map(f=>typeof f==='string'?{src:f}:f));
+ return `<div class="gal">${GAL[g].map((f,i)=>`<figure class="fr"><button data-g="${g}" data-i="${i}" aria-label="Ver foto en grande"><img loading="lazy" src="${esc(f.src)}" alt="${esc(f.pie||label||'Foto')}"></button>${f.pie?`<figcaption>${esc(f.pie)}</figcaption>`:''}</figure>`).join('')}</div>`};
+const vids=(list,label)=>{if(!(list||[]).length)return '';const vert=list.every(v=>/shorts\//.test(v.video||''));
+ return `<div class="vids${vert?' vert':''}">${list.map(v=>`<div class="vid${vert?' vert':''}">${video(v.video,v.titulo||label)}${v.titulo?`<p>${esc(v.titulo)}</p>`:''}</div>`).join('')}</div>`};
 const renderTaller=t=>{
  const nm=t.titulo||'Taller';
  $('tallerView').innerHTML=`<div class="wrap"><a class="back" href="#talleres">‹ Volver a talleres</a></div>
@@ -317,7 +347,8 @@ const renderTaller=t=>{
  <div class="wrap">${(t.bloques||[]).map(b=>{
   if(b.tipo==='fila')return `<div class="row"><div>${media(b.izq,nm)}</div><div class="txt">${paras(b.texto,'Texto del taller')}</div><div class="side2">${media(b.der,nm,'sage')}</div></div>`;
   if(b.tipo==='pdf')return `<div class="blk doc"><h3>${esc(b.titulo||'Presentación')}</h3>${visor(b.pdf,b.titulo||nm)}</div>`;
-  if(b.tipo==='video')return `<div class="blk doc"><h3>${esc(b.titulo||'Video')}</h3><div class="vid">${video(b.video,b.titulo||nm)}</div></div>`;
+  if(b.tipo==='video')return b.video?`<div class="blk doc"><h3>${esc(b.titulo||'Video')}</h3><div class="vid solo">${video(b.video,b.titulo||nm)}</div></div>`:'';
+  if(b.tipo==='fotos')return `<div class="blk">${b.titulo?`<div class="doc"><h3>${esc(b.titulo)}</h3></div>`:''}${gal(b.fotos,nm)}</div>`;
   return '';
  }).join('')}<div style="text-align:center;padding:20px 0 60px"><a class="back" href="#talleres">‹ Volver a talleres</a></div></div>`;
  bindVisors($('tallerView'));
@@ -334,9 +365,11 @@ const canva=(d)=>{const id=canvaId(d.canva);if(!id)return `<p class="empty">Enla
 const docList=arr=>(arr||[]).map(d=>`<div class="doc"><h3>${esc(d.titulo)}</h3>${d.canva?canva(d):visor(d.pdf,d.titulo)}</div>`).join('');
 $('rotDocs').innerHTML=docList(C.rotacion);
 $('trab').innerHTML=docList(C.trabajos);
-$('multi').innerHTML=(C.multimedia||[]).map(m=>`<div class="doc"><h3>${esc(m.titulo)}</h3><div class="vids">${
- (m.videos||[]).length?m.videos.map(v=>`<div class="vid">${video(v.video,v.titulo||m.titulo)}<p>${esc(v.titulo||'')}</p></div>`).join(''):`<div class="vid"><div class="ph">Aquí irán los videos de ${esc(m.titulo.toLowerCase())}</div></div>`
-}</div></div>`).join('');
+$('multi').innerHTML=(C.multimedia||[]).filter(m=>(m.videos||[]).length||(m.fotos||[]).length).map(m=>`<div class="doc"><h3>${esc(m.titulo)}</h3>${vids(m.videos,m.titulo)}${gal(m.fotos,m.titulo)}</div>`).join('');
+const CG=C.congresos||{};
+$('congr').innerHTML=(CG.intro?`<p class="intro">${esc(CG.intro)}</p>`:'')+(CG.lista||[]).map(c=>`<div class="cg"><h3>${esc(c.titulo)}</h3>${c.texto?paras(c.texto,''):''}${gal(c.fotos,c.titulo)}</div>`).join('');
+$('webi').innerHTML=(C.webinar||[]).map(w=>`<div class="doc">${w.titulo?`<h3>${esc(w.titulo)}</h3>`:''}<div class="vid solo">${video(w.video,w.titulo||'Webinar')}</div></div>`).join('');
+document.addEventListener('click',e=>{const b=e.target.closest('.fr button');if(!b)return;lbOpenImgs(GAL[+b.dataset.g],+b.dataset.i)});
 (C.ocultas||[]).forEach(s=>{const el=$(s);if(el)el.hidden=true;const a=document.querySelector(`.menu a[data-s="${s}"]`);if(a)a.hidden=true});
 if(faltan)$('note').hidden=false;
 
@@ -344,11 +377,13 @@ if(faltan)$('note').hidden=false;
 const lb={v:null,i:0,n:0,tok:0};
 const lbDraw=async()=>{
  const st=$('lbStage'),v=lb.v,tok=++lb.tok;$('lbN').textContent=`${lb.i+1} / ${lb.n}`;
+ if(lb.imgs){const f=lb.imgs[lb.i];st.innerHTML=`<img src="${esc(f.src)}" alt="${esc(f.pie||'Foto')}">`;return}
  if(!v.dataset.pdf){st.innerHTML=`<div class="ph">Aquí irá: ${esc(v.dataset.label)}<br>página ${lb.i+1}</div>`;return}
  st.innerHTML='<span class="load" style="color:#fff">Cargando…</span>';
  try{const doc=await getDoc(v.dataset.pdf);const c=document.createElement('canvas');const box=document.createElement('div');box.style.cssText='position:absolute;inset:12px 12px 80px';document.body.appendChild(box);await drawPage(doc,lb.i,box,c);box.remove();if(tok===lb.tok){st.innerHTML='';st.appendChild(c)}}catch(e){st.innerHTML='<span class="load" style="color:#fff">No se pudo mostrar esta página</span>'}
 };
-const lbOpen=(v,i)=>{lb.v=v;lb.n=+(v.dataset.pages||DEMO);lb.i=Math.min(i,lb.n-1);lbDraw();$('lb').classList.add('on');document.body.classList.add('lock');$('lbX').focus()};
+const lbOpenImgs=(imgs,i)=>{lb.imgs=imgs;lb.v=null;lb.n=imgs.length;lb.i=i;lbDraw();$('lb').classList.add('on');document.body.classList.add('lock');$('lbX').focus()};
+const lbOpen=(v,i)=>{lb.imgs=null;lb.v=v;lb.n=+(v.dataset.pages||DEMO);lb.i=Math.min(i,lb.n-1);lbDraw();$('lb').classList.add('on');document.body.classList.add('lock');$('lbX').focus()};
 const lbClose=()=>{$('lb').classList.remove('on');document.body.classList.remove('lock')};
 $('lbPrev').onclick=()=>{lb.i=(lb.i-1+lb.n)%lb.n;lbDraw()};
 $('lbNext').onclick=()=>{lb.i=(lb.i+1)%lb.n;lbDraw()};
