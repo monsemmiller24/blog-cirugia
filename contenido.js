@@ -75,7 +75,60 @@ Aquí encontrarás mis resúmenes, mis talleres y mis recuerdos de esta etapa. A
       { titulo: 'Patologías biliares', pdf: 'pdf/clases/semana-3/patologias-biliares.pdf' },
       { titulo: 'Respuesta sistemática a la lesión y apoyo metabólico', pdf: 'pdf/clases/semana-3/respuesta-sistematica-y-apoyo-metabolico.pdf' },
       { titulo: 'Paciente quirúrgico crítico (UCI)', pdf: 'pdf/clases/semana-3/paciente-quirurgico-critico-uci.pdf' },
-      { titulo: 'Prioridades en trauma, vía aérea y shock', pdf: 'pdf/clases/semana-3/prioridades-en-trauma-via-aerea-y-shock.pdf' }
+      { titulo: 'Prioridades en trauma, vía aérea y shock', pdf: 'pdf/clases/semana-3/prioridades-en-trauma-via-aerea-y-shock.pdf' },
+      { titulo: 'Enfermedad ulceropéptica y tumores benignos del estómago', pdf: 'pdf/clases/semana-3/enfermedad-ulceropeptica-y-tumores-benignos-del-estomago.pdf' },
+      { titulo: 'Hemorragia digestiva alta y baja', pdf: 'pdf/clases/semana-3/hemorragia-digestiva-alta-y-baja.pdf' },
+      { titulo: 'Apendicitis aguda', pdf: 'pdf/clases/semana-3/apendicitis-aguda.pdf' },
+      { titulo: 'Tumor carcinoide del apéndice', pdf: 'pdf/clases/semana-3/tumor-carcinoide-del-apendice.pdf' }
+    ]},
+    { titulo: 'Semana 4', clases: [
+      { titulo: 'Cirugía torácica: pleura, pulmón y mediastino', pdf: 'pdf/clases/semana-4/cirugia-toracica-pleura-pulmon-y-mediastino.pdf' },
+      { titulo: 'Clase especial: Cirugía cardiovascular pediátrica', pdf: 'pdf/clases/semana-4/especial-cirugia-cardiovascular-pediatrica.pdf' },
+      { titulo: 'Enfermedades arteriales', pdf: 'pdf/clases/semana-4/enfermedades-arteriales.pdf' },
+      { titulo: 'Enfermedades venosas', pdf: 'pdf/clases/semana-4/enfermedades-venosas.pdf' },
+      { titulo: 'Hernias de la pared abdominal', pdf: 'pdf/clases/semana-4/hernias-de-la-pared-abdominal.pdf' },
+      { titulo: 'Enfermedad diverticular', pdf: 'pdf/clases/semana-4/enfermedad-diverticular.pdf' },
+      { titulo: 'Vólvulo colónico', pdf: 'pdf/clases/semana-4/volvulo-colonico.pdf' },
+      { titulo: 'Enfermedad inflamatoria intestinal', pdf: 'pdf/clases/semana-4/enfermedad-inflamatoria-intestinal.pdf' },
+      { titulo: 'Clase especial: Avances en cirugía cardiovascular', pdf: 'pdf/clases/semana-4/especial-avances-en-cirugia-cardiovascular.pdf' }
+    ]},
+    { titulo: 'Semana 5', clases: [
+      { titulo: 'Clase especial: Abordaje de las urgencias quirúrgicas', pdf: 'pdf/clases/semana-5/especial-abordaje-de-las-urgencias-quirurgicas.pdf' },
+      { titulo: 'Abdomen agudo', pdf: 'pdf/clases/semana-5/abdomen-agudo.pdf' },
+      { titulo: 'Hernias, ostomías, drenajes e imagenología en cirugía', pdf: 'pdf/clases/semana-5/hernias-ostomias-drenajes-e-imagenologia-en-cirugia.pdf' },
+      { titulo: 'Clase especial: Psicología para cirujanos', pdf: 'pdf/clases/semana-5/especial-psicologia-para-cirujanos.pdf' },
+      { titulo: 'Ética en cirugía', pdf: 'pdf/clases/semana-5/etica-en-cirugia.pdf' },
+      { titulo: 'Obstrucción intestinal', pdf: 'pdf/clases/semana-5/obstruccion-intestinal.pdf' }
+    ]},
+    { titulo: 'Semana 6', clases: [
+      { titulo: 'Pancreatitis aguda', pdf: 'pdf/clases/semana-6/pancreatitis-aguda.pdf' },
+      { titulo: 'Neoplasias de páncreas', pdf: 'pdf/clases/semana-6/neoplasias-de-pancreas.pdf' },
+      { titulo: 'Lesiones benignas de la mama', pdf: 'pdf/clases/semana-6/lesiones-benignas-de-la-mama.pdf' },
+      { titulo: 'Tumores malignos de la mama', pdf: 'pdf/clases/semana-6/tumores-malignos-de-la-mama.pdf' },
+      { titulo: 'Clase especial: Cirugía robótica', pdf: 'pdf/clases/semana-6/especial-cirugia-robotica.pdf' },
+      { titulo: 'Melanoma maligno y cáncer de piel no melanoma', pdf: 'pdf/clases/semana-6/melanoma-maligno-y-cancer-de-piel-no-melanoma.pdf' },
+      { titulo: 'Tumores benignos del hígado', pdf: 'pdf/clases/semana-6/tumores-benignos-del-higado.pdf' },
+      { titulo: 'Hipertensión portal y trasplante hepático', pdf: 'pdf/clases/semana-6/hipertension-portal-y-trasplante-hepatico.pdf' }
+    ]},
+    { titulo: 'Semana 7', clases: [
+      { titulo: 'Clase especial: Cirugía oncológica y evolución de la cirugía', pdf: 'pdf/clases/semana-7/especial-cirugia-oncologica-y-evolucion-de-la-cirugia.pdf' },
+      { titulo: 'Enfermedad y tumores de colon, recto y ano', pdf: 'pdf/clases/semana-7/enfermedad-y-tumores-de-colon-recto-y-ano.pdf' },
+      { titulo: 'Enfermedades malignas de cabeza y cuello', pdf: 'pdf/clases/semana-7/enfermedades-malignas-de-cabeza-y-cuello.pdf' },
+      { titulo: 'Tumores de esófago', pdf: 'pdf/clases/semana-7/tumores-de-esofago.pdf' },
+      { titulo: 'Cirugía bariátrica-metabólica, obesidad y secuelas de la cirugía gastroduodenal', pdf: 'pdf/clases/semana-7/cirugia-bariatrica-metabolica-obesidad-y-secuelas-de-la-ciru.pdf' },
+      { titulo: 'Cirugía pediátrica I y II', pdf: 'pdf/clases/semana-7/cirugia-pediatrica-i-y-ii.pdf' }
+    ]},
+    { titulo: 'Semana 8', clases: [
+      { titulo: 'Clase especial: Cirugía endovascular', pdf: 'pdf/clases/semana-8/especial-cirugia-endovascular.pdf' },
+      { titulo: 'Anestesia práctica I y II', pdf: 'pdf/clases/semana-8/anestesia-practica-i-y-ii.pdf' },
+      { titulo: 'Patología benigna del esófago', pdf: 'pdf/clases/semana-8/patologia-benigna-del-esofago.pdf' },
+      { titulo: 'Hernias del hiato esofágico y ERGE', pdf: 'pdf/clases/semana-8/hernias-del-hiato-esofagico-y-erge.pdf' },
+      { titulo: 'Tiroides y paratiroides', pdf: 'pdf/clases/semana-8/tiroides-y-paratiroides.pdf' },
+      { titulo: 'Ofidismo y mordeduras', pdf: 'pdf/clases/semana-8/ofidismo-y-mordeduras.pdf' },
+      { titulo: 'Clase especial: Enfermedad carotídea y aneurisma aórtico abdominal', pdf: 'pdf/clases/semana-8/especial-enfermedad-carotidea-y-aneurisma-aortico-abdominal.pdf' },
+      { titulo: 'Cirugía plástica, reconstructiva y quemaduras', pdf: 'pdf/clases/semana-8/cirugia-plastica-reconstructiva-y-quemaduras.pdf' },
+      { titulo: 'Clase especial: Evaluación cardiovascular preoperatoria', pdf: 'pdf/clases/semana-8/especial-evaluacion-cardiovascular-preoperatoria.pdf' },
+      { titulo: 'Ética y cirugía basada en evidencia', pdf: 'pdf/clases/semana-8/etica-y-cirugia-basada-en-evidencia.pdf' }
     ]}
   ],
 
@@ -125,8 +178,8 @@ Aquí encontrarás mis resúmenes, mis talleres y mis recuerdos de esta etapa. A
 
   /* ---------- TRABAJOS ---------- */
   trabajos: [
-    { titulo: 'Caso clínico', pdf: '' },
-    { titulo: 'Póster', pdf: '' }
+    { titulo: 'Caso clínico', pdf: 'pdf/trabajos/caso-clinico.pdf' },
+    { titulo: 'Póster', pdf: 'pdf/trabajos/poster.pdf' }
   ],
 
   /* Secciones escondidas del menú y de la página */
