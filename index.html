@@ -61,15 +61,17 @@ button{font:inherit;cursor:pointer}
 <main id="main">
 
 <style>
-.hero{--fw:min(calc(100vw - 2 * max(4vw,16px)),calc((100vh - 150px) * 4 / 3),1200px);position:relative;display:block!important;min-height:0!important;padding:28px max(4vw,16px)!important;background:var(--pink)}
-.hero>#heroImg{position:relative!important;inset:auto!important;width:var(--fw);aspect-ratio:4/3;margin:0 auto;border:12px solid #fff;border-radius:8px;box-shadow:0 14px 40px rgba(59,42,49,.22);background:#fff;overflow:hidden}
+.hero{--fw:min(calc(100vw - 2 * max(4vw,16px)),calc((100vh - 150px) * 5 / 4),1200px);position:relative;display:block!important;min-height:0!important;padding:28px max(4vw,16px)!important;background:var(--pink)}
+.hero>#heroImg{position:relative!important;inset:auto!important;width:var(--fw);aspect-ratio:5/4;margin:0 auto;border:12px solid #fff;border-radius:8px;box-shadow:0 14px 40px rgba(59,42,49,.22);background:#fff;overflow:hidden}
 .hero>#heroImg>img.hfg{width:100%!important;height:100%!important;object-fit:cover!important;display:block}
-.hero .box{position:absolute;left:calc(50% - var(--fw) / 2 + 30px);top:calc(28px + 12px + var(--fw) * .04);transform:none;width:min(calc(var(--fw) * .34),400px);z-index:1;background:rgba(255,255,255,.8);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:20px;box-shadow:0 10px 30px rgba(59,42,49,.18);padding:22px 22px 18px!important;text-align:center;color:var(--ink)}
-.hero .box .T{color:var(--ink);font-size:clamp(24px,2.6vw,36px)}
-.hero .box .bar{margin:14px auto;background:var(--rose)}
-.hero .box .who{color:var(--wine)}
-.hero .box small{color:#6B3A4B}
-.hero .box img{position:absolute;right:-22px;bottom:-6px;width:44px}
+.hero .box{position:absolute;left:calc(50% - var(--fw) / 2 + 40px);top:calc(28px + 12px + 22px);transform:none;width:min(calc(var(--fw) * .36),460px);z-index:1;background:none!important;box-shadow:none!important;border-radius:0;padding:0!important;text-align:left;color:#fff}
+.hero .box .T{color:#fff;font-size:max(24px,calc(var(--fw) * .036));text-shadow:0 2px 14px rgba(0,0,0,.45),0 0 2px rgba(0,0,0,.3)}
+.hero .box .bar{margin:12px 0;background:var(--pink);box-shadow:0 1px 6px rgba(0,0,0,.25)}
+.hero .box .who{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.hero .box small{color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.55)}
+.hero .box img{display:none}
+.bigfig{display:none}
+@media(min-width:1000px) and (min-aspect-ratio:13/10){.bigfig{display:block;position:absolute;top:50%;right:calc((100% - var(--fw)) / 4);transform:translate(50%,-50%);height:min(80%,600px);width:auto;max-width:calc((100% - var(--fw)) / 2 - 20px);object-fit:contain;filter:drop-shadow(0 10px 18px rgba(59,42,49,.18))}}
 .hero>#heroImg{position:absolute;inset:0}.hero>#heroImg>*{width:100%;height:100%;object-fit:cover;border-radius:0}.hero>#heroImg .ph{align-items:flex-start;justify-content:flex-end;padding:16px 20px}
 .xx{position:absolute;inset:0;border-radius:0;align-items:flex-start;justify-content:flex-end;padding:16px 20px}
 .box{position:relative;background:#fff;border-radius:22px;padding:clamp(24px,4vw,40px) clamp(20px,4vw,48px) 28px;text-align:center;width:min(500px,100%);box-shadow:0 10px 40px rgba(59,42,49,.12)}
@@ -77,7 +79,7 @@ button{font:inherit;cursor:pointer}
 .box .who{font-family:'Oswald';letter-spacing:.12em;font-size:clamp(16px,2.4vw,20px);color:var(--wine)}
 .box small{display:block;color:var(--mute);font-size:14px;margin-top:6px}
 .box img{position:absolute;right:-28px;bottom:-6px;width:clamp(40px,6vw,58px)}
-@media(max-width:600px){.box img{right:-8px}.hero{padding:16px 16px 24px!important}.hero>#heroImg{border-width:8px}.hero .box{position:relative;left:auto;top:auto;transform:none;width:auto;margin:-28px 10px 0;background:#fff}.hero .box .T{font-size:32px}.hero .box img{right:-6px;width:40px}}
+@media(max-width:600px){.hero{padding:16px 16px 24px!important}.hero>#heroImg{border-width:8px}.hero .box{position:relative;left:auto;top:auto;width:auto;margin:18px 4px 0;color:var(--ink);text-align:center}.hero .box .T{font-size:32px;color:var(--ink);text-shadow:none}.hero .box .bar{margin:12px auto;background:#fff;box-shadow:none}.hero .box .who{color:var(--wine);text-shadow:none}.hero .box small{color:#6B3A4B;text-shadow:none}.hero .box img{display:block;position:static;width:44px;margin:10px auto 0}}
 .about{background:var(--pink2)}
 .about .in,.place .in{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:36px;align-items:center;padding-block:40px}
 #smFoto>*{height:480px;width:100%;object-fit:cover;object-position:50% 20%;border-radius:18px}.about .ph{height:420px;background:repeating-linear-gradient(135deg,#fff 0 14px,#FFF6F8 14px 28px)}
@@ -175,6 +177,10 @@ details.cl .chev{background:var(--pink2);width:26px;height:26px;font-size:15px}
 .cg:nth-child(even){background:var(--sage)}
 .cg h3{font-family:'Oswald';font-weight:500;letter-spacing:.03em;font-size:clamp(20px,3vw,26px);text-transform:uppercase;line-height:1.2;text-align:center;margin:0;background:none;color:var(--ink);padding:0}
 .cg .gal{margin-top:18px}
+.gal.full{align-items:start;grid-template-columns:repeat(auto-fit,minmax(260px,480px));justify-content:center}
+.gal.full .fr img{aspect-ratio:auto;height:auto;object-fit:contain}
+.cg .gal.full{grid-template-columns:minmax(0,640px);justify-content:center}
+.cert{font-family:'Pacifico';color:var(--wine);text-align:center;font-size:20px;margin:26px 0 0}
 @media(max-width:600px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.fr{padding:6px 6px 10px}.fr figcaption{font-size:13px}}
 </style>
 <section id="rotacion" class="sec" data-s="rotacion">
@@ -260,6 +266,7 @@ if(C.nombreBlog){$('logo').textContent=C.nombreBlog.toUpperCase();document.title
 $('hAutora').textContent=(C.autora||'').toUpperCase();
 $('hSub').innerHTML=`Estudiante de ${or(C.semestre,'X')} semestre de Medicina · ${esc(C.universidad||'')}`;
 $('hFig').src=C.figura||'img/figura.webp';
+{const bf=document.createElement('img');bf.className='bigfig';bf.src=C.figura||'img/figura.webp';bf.alt='';bf.setAttribute('aria-hidden','true');document.querySelector('.hero').appendChild(bf)}
 $('heroImg').innerHTML=C.fotoPortada?`<img class="hfg" src="${esc(C.fotoPortada)}" alt="Foto de portada">`:'<div class="ph">Foto de portada</div>';
 if(C.frase&&C.frase.trim())$('hFrase').textContent=C.frase;else $('hFrase').hidden=true;
 const sm=C.sobreMi||{};
@@ -332,8 +339,8 @@ const T=C.talleres||[];
 $('tallerCards').innerHTML=T.map((t,i)=>`<a class="card" href="#${esc(t.id)}">${or(t.titulo,'Título del taller '+(i+1))}</a>`).join('');
 const media=(src,alt,cls)=>{if(!src)return `<div class="ph ${cls||''}">Foto o video</div>`;if(/drive\.google|youtu/.test(src)||/\.(mp4|webm)$/i.test(src))return video(src,alt);return `<img loading="lazy" src="${esc(src)}" alt="${esc(alt)}">`};
 const GAL=[];
-const gal=(fotos,label)=>{if(!(fotos||[]).length)return '';const g=GAL.length;GAL.push(fotos.map(f=>typeof f==='string'?{src:f}:f));
- return `<div class="gal">${GAL[g].map((f,i)=>`<figure class="fr"><button data-g="${g}" data-i="${i}" aria-label="Ver foto en grande"><img loading="lazy" src="${esc(f.src)}" alt="${esc(f.pie||label||'Foto')}"></button>${f.pie?`<figcaption>${esc(f.pie)}</figcaption>`:''}</figure>`).join('')}</div>`};
+const gal=(fotos,label,full)=>{if(!(fotos||[]).length)return '';const g=GAL.length;GAL.push(fotos.map(f=>typeof f==='string'?{src:f}:f));
+ return `<div class="gal${full?' full':''}">${GAL[g].map((f,i)=>`<figure class="fr"><button data-g="${g}" data-i="${i}" aria-label="Ver foto en grande"><img loading="lazy" src="${esc(f.src)}" alt="${esc(f.pie||label||'Foto')}"></button>${f.pie?`<figcaption>${esc(f.pie)}</figcaption>`:''}</figure>`).join('')}</div>`};
 const vids=(list,label)=>{if(!(list||[]).length)return '';const vert=list.every(v=>/shorts\//.test(v.video||''));
  return `<div class="vids${vert?' vert':''}">${list.map(v=>`<div class="vid${vert?' vert':''}">${video(v.video,v.titulo||label)}${v.titulo?`<p>${esc(v.titulo)}</p>`:''}</div>`).join('')}</div>`};
 const renderTaller=t=>{
@@ -344,7 +351,7 @@ const renderTaller=t=>{
   if(b.tipo==='fila')return `<div class="row"><div>${media(b.izq,nm)}</div><div class="txt">${paras(b.texto,'Texto del taller')}</div><div class="side2">${media(b.der,nm,'sage')}</div></div>`;
   if(b.tipo==='pdf')return `<div class="blk doc"><h3>${esc(b.titulo||'Presentación')}</h3>${visor(b.pdf,b.titulo||nm)}</div>`;
   if(b.tipo==='video')return b.video?`<div class="blk doc"><h3>${esc(b.titulo||'Video')}</h3><div class="vid solo">${video(b.video,b.titulo||nm)}</div></div>`:'';
-  if(b.tipo==='fotos')return `<div class="blk">${b.titulo?`<div class="doc"><h3>${esc(b.titulo)}</h3></div>`:''}${gal(b.fotos,nm)}</div>`;
+  if(b.tipo==='fotos')return `<div class="blk">${b.titulo?`<div class="doc"><h3>${esc(b.titulo)}</h3></div>`:''}${gal(b.fotos,nm,true)}</div>`;
   return '';
  }).join('')}<div style="text-align:center;padding:20px 0 60px"><a class="back" href="#talleres">‹ Volver a talleres</a></div></div>`;
  bindVisors($('tallerView'));
@@ -363,7 +370,7 @@ $('rotDocs').innerHTML=docList(C.rotacion);
 $('trab').innerHTML=docList(C.trabajos);
 $('multi').innerHTML=(C.multimedia||[]).filter(m=>(m.videos||[]).length||(m.fotos||[]).length).map(m=>`<div class="doc"><h3>${esc(m.titulo)}</h3>${vids(m.videos,m.titulo)}${gal(m.fotos,m.titulo)}</div>`).join('');
 const CG=C.congresos||{};
-$('congr').innerHTML=(CG.intro?`<p class="intro">${esc(CG.intro)}</p>`:'')+(CG.lista||[]).map(c=>`<div class="cg"><h3>${esc(c.titulo)}</h3>${c.texto?paras(c.texto,''):''}${gal(c.fotos,c.titulo)}</div>`).join('');
+$('congr').innerHTML=(CG.intro?`<p class="intro">${esc(CG.intro)}</p>`:'')+(CG.lista||[]).map(c=>`<div class="cg"><h3>${esc(c.titulo)}</h3>${c.texto?paras(c.texto,''):''}${gal(c.fotos,c.titulo)}${c.certificado?`<p class="cert">Certificado</p>${gal([{src:c.certificado}],'Certificado de '+c.titulo,true)}`:''}</div>`).join('');
 document.addEventListener('click',e=>{const b=e.target.closest('.fr button');if(!b)return;lbOpenImgs(GAL[+b.dataset.g],+b.dataset.i)});
 (C.ocultas||[]).forEach(s=>{const el=$(s);if(el)el.hidden=true;const a=document.querySelector(`.menu a[data-s="${s}"]`);if(a)a.hidden=true});
 if(faltan)$('note').hidden=false;

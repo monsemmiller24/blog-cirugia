@@ -191,8 +191,8 @@ Aquí encontrarás mis resúmenes, mis talleres y mis recuerdos de esta etapa. A
     lista: [
       { titulo: 'XXX Congreso Centroamericano y del Caribe de Gastroenterología y Endoscopía Digestiva', fotos: [
         'img/web/congreso-gastro-1.jpg', 'img/web/congreso-gastro-2.jpg', 'img/web/congreso-gastro-3.jpg'
-      ]},
-      { titulo: 'XXIX Jornada Científica' }
+      ], certificado: 'img/web/certificado-congreso-gastro.jpg' },
+      { titulo: 'XXIX Jornada Científica', certificado: 'img/web/certificado-jornada-cientifica.jpg' }
     ]
   },
 
