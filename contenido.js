@@ -178,10 +178,11 @@ Aquí encontrarás mis resúmenes, mis talleres y mis recuerdos de esta etapa. A
     ]}
   ],
 
-  /* ---------- TRABAJOS ---------- */
+  /* ---------- TRABAJOS (pdf, canva o video) ---------- */
   trabajos: [
     { titulo: 'Caso clínico', pdf: 'pdf/trabajos/caso-clinico.pdf' },
-    { titulo: 'Póster', pdf: 'pdf/trabajos/poster.pdf' }
+    { titulo: 'Póster', pdf: 'pdf/trabajos/poster.pdf' },
+    { titulo: 'Webinar', subtitulo: 'Cirugía fetal: avances actuales en el tratamiento intrauterino', video: 'https://youtu.be/pUUrc2cLA-U' }
   ],
 
   /* ---------- CONGRESOS ---------- */
@@ -194,11 +195,6 @@ Aquí encontrarás mis resúmenes, mis talleres y mis recuerdos de esta etapa. A
       { titulo: 'XXIX Jornada Científica' }
     ]
   },
-
-  /* ---------- WEBINAR ---------- */
-  webinar: [
-    { titulo: 'Cirugía fetal: avances actuales en el tratamiento intrauterino', video: 'https://youtu.be/pUUrc2cLA-U' }
-  ],
 
   /* Secciones escondidas del menú y de la página */
   ocultas: []

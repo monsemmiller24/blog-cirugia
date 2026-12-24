@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Blog de Cirugía · Monserrat Miller</title>
-<meta name="description" content="Blog personal de cirugía de una estudiante de medicina, organizado como una sola página con menú arriba. Tiene secciones de inicio, clases por semana, talleres, rotación, multimedia, trabajos, congresos y webinar, con documentos que se pasan como diapositivas. Estilo pastel rosa y verde salvia con títulos grandes y franjas en letra cursiva.">
+<meta name="description" content="Blog personal de cirugía de una estudiante de medicina, organizado como una sola página con menú arriba. Tiene secciones de inicio, clases por semana, talleres, rotación, multimedia, trabajos y congresos, con documentos que se pasan como diapositivas. Estilo pastel rosa y verde salvia con títulos grandes y franjas en letra cursiva.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5.0.0/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5.0.0/500.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/pacifico@5.0.0/400.css">
@@ -53,7 +53,7 @@ button{font:inherit;cursor:pointer}
 <nav class="nav" aria-label="Secciones">
  <a class="logo" href="#inicio" id="logo">BLOG DE CIRUGÍA</a>
  <div class="menu" id="menu">
-  <a href="#inicio" data-s="inicio">Inicio</a><a href="#clases" data-s="clases">Clases</a><a href="#talleres" data-s="talleres">Talleres</a><a href="#rotacion" data-s="rotacion">Rotación</a><a href="#multimedia" data-s="multimedia">Multimedia</a><a href="#trabajos" data-s="trabajos">Trabajos</a><a href="#congresos" data-s="congresos">Congresos</a><a href="#webinar" data-s="webinar">Webinar</a>
+  <a href="#inicio" data-s="inicio">Inicio</a><a href="#clases" data-s="clases">Clases</a><a href="#talleres" data-s="talleres">Talleres</a><a href="#rotacion" data-s="rotacion">Rotación</a><a href="#multimedia" data-s="multimedia">Multimedia</a><a href="#trabajos" data-s="trabajos">Trabajos</a><a href="#congresos" data-s="congresos">Congresos</a>
  </div>
 </nav>
 <div class="note" id="note" hidden>Blog en construcción: lo que está entre corchetes se reemplaza con tu información.</div>
@@ -62,15 +62,15 @@ button{font:inherit;cursor:pointer}
 
 <style>
 .hero{position:relative;min-height:min(760px,92vh);display:grid;place-items:end start;padding:40px max(5vw,16px)}
-.hero>#heroImg{overflow:hidden;background:#3B2A31}
-.hero>#heroImg img.hbg{position:absolute;inset:0;object-fit:cover;filter:blur(26px) brightness(.72) saturate(1.1);transform:scale(1.15)}
-.hero>#heroImg img.hfg{position:absolute;inset:0;object-fit:contain!important;object-position:82% 50%;padding:28px 0;filter:drop-shadow(0 10px 30px rgba(0,0,0,.35))}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(40,20,30,.62) 0%,rgba(40,20,30,.25) 38%,rgba(40,20,30,0) 60%);pointer-events:none}
-.hero .box{z-index:1;background:transparent!important;box-shadow:none!important;text-align:left;padding:0!important;color:#fff;width:min(560px,100%)}
-.hero .box .T{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.35)}
-.hero .box .bar{margin:14px 0;background:var(--pink)}
-.hero .box .who{color:#fff}
-.hero .box small{color:rgba(255,255,255,.9)}
+.hero>#heroImg{background:var(--pink);display:flex;align-items:center;justify-content:flex-end;padding:32px max(5vw,24px)}
+.hero>#heroImg>img.hfg{width:auto!important;height:auto!important;max-width:52%;max-height:100%;object-fit:contain!important;border:12px solid #fff!important;border-radius:6px!important;box-shadow:0 14px 40px rgba(59,42,49,.22)}
+
+.hero{place-items:center start!important}
+.hero .box{z-index:1;background:transparent!important;box-shadow:none!important;text-align:left;padding:0!important;color:var(--ink);width:min(44%,560px)}
+.hero .box .T{color:var(--ink)}
+.hero .box .bar{margin:14px 0;background:#fff}
+.hero .box .who{color:var(--wine)}
+.hero .box small{color:#6B3A4B}
 .hero .box img{position:static;display:inline-block;vertical-align:bottom;width:48px;margin-top:10px}
 .hero>#heroImg{position:absolute;inset:0}.hero>#heroImg>*{width:100%;height:100%;object-fit:cover;border-radius:0}.hero>#heroImg .ph{align-items:flex-start;justify-content:flex-end;padding:16px 20px}
 .xx{position:absolute;inset:0;border-radius:0;align-items:flex-start;justify-content:flex-end;padding:16px 20px}
@@ -79,7 +79,7 @@ button{font:inherit;cursor:pointer}
 .box .who{font-family:'Oswald';letter-spacing:.12em;font-size:clamp(16px,2.4vw,20px);color:var(--wine)}
 .box small{display:block;color:var(--mute);font-size:14px;margin-top:6px}
 .box img{position:absolute;right:-28px;bottom:-6px;width:clamp(40px,6vw,58px)}
-@media(max-width:600px){.box img{right:-8px}.hero{min-height:calc(133vw + 250px);place-items:start;padding:20px 16px}.hero>#heroImg img.hfg{object-position:50% 100%;padding:0}.hero::after{background:linear-gradient(180deg,rgba(40,20,30,.6) 0%,rgba(40,20,30,.2) 32%,rgba(40,20,30,0) 50%)}.hero .box h1{font-size:34px}.hero .box img{width:34px;margin-top:6px}}
+@media(max-width:600px){.box img{right:-8px}.hero{min-height:calc(133vw + 250px);place-items:start!important;padding:20px 16px}.hero .box{width:100%}.hero>#heroImg{align-items:flex-end;justify-content:center;padding:16px}.hero>#heroImg>img.hfg{max-width:100%;max-height:calc(100% - 230px);border-width:8px!important}.hero .box h1{font-size:34px}.hero .box img{width:34px;margin-top:6px}}
 .about{background:var(--pink2)}
 .about .in,.place .in{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:36px;align-items:center;padding-block:40px}
 #smFoto>*{height:480px;width:100%;object-fit:cover;object-position:50% 20%;border-radius:18px}.about .ph{height:420px;background:repeating-linear-gradient(135deg,#fff 0 14px,#FFF6F8 14px 28px)}
@@ -195,10 +195,6 @@ details.cl .chev{background:var(--pink2);width:26px;height:26px;font-size:15px}
  <div class="sh"><h2 class="T">Congresos</h2><div class="bar" style="background:var(--sage2)"></div></div>
  <div class="wrap"><div class="docs" id="congr"></div></div>
 </section>
-<section id="webinar" class="sec" data-s="webinar">
- <div class="sh"><h2 class="T">Webinar</h2><div class="bar"></div></div>
- <div class="wrap"><div class="docs" id="webi"></div></div>
-</section>
 </main>
 
 <style>
@@ -266,7 +262,7 @@ if(C.nombreBlog){$('logo').textContent=C.nombreBlog.toUpperCase();document.title
 $('hAutora').textContent=(C.autora||'').toUpperCase();
 $('hSub').innerHTML=`Estudiante de ${or(C.semestre,'X')} semestre de Medicina · ${esc(C.universidad||'')}`;
 $('hFig').src=C.figura||'img/figura.webp';
-$('heroImg').innerHTML=C.fotoPortada?`<img class="hbg" src="${esc(C.fotoPortada)}" alt="" aria-hidden="true"><img class="hfg" src="${esc(C.fotoPortada)}" alt="Foto de portada">`:'<div class="ph">Foto de portada</div>';
+$('heroImg').innerHTML=C.fotoPortada?`<img class="hfg" src="${esc(C.fotoPortada)}" alt="Foto de portada">`:'<div class="ph">Foto de portada</div>';
 if(C.frase&&C.frase.trim())$('hFrase').textContent=C.frase;else $('hFrase').hidden=true;
 const sm=C.sobreMi||{};
 $('smFoto').innerHTML=sm.foto?`<img src="${esc(sm.foto)}" alt="Foto de ${esc(C.autora||'')}">`:'<div class="ph" style="background:repeating-linear-gradient(135deg,#fff 0 14px,#FFF6F8 14px 28px)">Tu foto</div>';
@@ -364,13 +360,12 @@ const canva=(d)=>{const id=canvaId(d.canva);if(!id)return `<p class="empty">Enla
  const src=`https://www.canva.com/design/${id}/${verb}?embed`;
  return `<div class="cv" style="aspect-ratio:${R[0]} / ${R[1]};width:min(100%,820px,calc(80vh * ${R[0]} / ${R[1]}))"><iframe loading="lazy" src="${esc(src)}" title="${esc(d.titulo)}" allow="fullscreen" allowfullscreen></iframe></div>
  <div class="ctl"><a class="big" href="${esc(d.canva)}" target="_blank" rel="noopener">Abrir en Canva</a></div>`};
-const docList=arr=>(arr||[]).map(d=>`<div class="doc"><h3>${esc(d.titulo)}</h3>${d.canva?canva(d):visor(d.pdf,d.titulo)}</div>`).join('');
+const docList=arr=>(arr||[]).map(d=>`<div class="doc"><h3>${esc(d.titulo)}</h3>${d.subtitulo?`<p class="intro" style="margin:0 0 12px">${esc(d.subtitulo)}</p>`:''}${d.video?`<div class="vid solo">${video(d.video,d.titulo)}</div>`:d.canva?canva(d):visor(d.pdf,d.titulo)}</div>`).join('');
 $('rotDocs').innerHTML=docList(C.rotacion);
 $('trab').innerHTML=docList(C.trabajos);
 $('multi').innerHTML=(C.multimedia||[]).filter(m=>(m.videos||[]).length||(m.fotos||[]).length).map(m=>`<div class="doc"><h3>${esc(m.titulo)}</h3>${vids(m.videos,m.titulo)}${gal(m.fotos,m.titulo)}</div>`).join('');
 const CG=C.congresos||{};
 $('congr').innerHTML=(CG.intro?`<p class="intro">${esc(CG.intro)}</p>`:'')+(CG.lista||[]).map(c=>`<div class="cg"><h3>${esc(c.titulo)}</h3>${c.texto?paras(c.texto,''):''}${gal(c.fotos,c.titulo)}</div>`).join('');
-$('webi').innerHTML=(C.webinar||[]).map(w=>`<div class="doc">${w.titulo?`<h3>${esc(w.titulo)}</h3>`:''}<div class="vid solo">${video(w.video,w.titulo||'Webinar')}</div></div>`).join('');
 document.addEventListener('click',e=>{const b=e.target.closest('.fr button');if(!b)return;lbOpenImgs(GAL[+b.dataset.g],+b.dataset.i)});
 (C.ocultas||[]).forEach(s=>{const el=$(s);if(el)el.hidden=true;const a=document.querySelector(`.menu a[data-s="${s}"]`);if(a)a.hidden=true});
 if(faltan)$('note').hidden=false;
