@@ -62,7 +62,9 @@ button{font:inherit;cursor:pointer}
 
 <style>
 .hero{position:relative;min-height:min(760px,92vh);display:grid;place-items:end start;padding:40px max(5vw,16px)}
-.hero>#heroImg img{object-position:50% 62%}
+.hero>#heroImg{overflow:hidden;background:#3B2A31}
+.hero>#heroImg img.hbg{position:absolute;inset:0;object-fit:cover;filter:blur(26px) brightness(.72) saturate(1.1);transform:scale(1.15)}
+.hero>#heroImg img.hfg{position:absolute;inset:0;object-fit:contain!important;object-position:82% 50%;padding:28px 0;filter:drop-shadow(0 10px 30px rgba(0,0,0,.35))}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(40,20,30,.62) 0%,rgba(40,20,30,.25) 38%,rgba(40,20,30,0) 60%);pointer-events:none}
 .hero .box{z-index:1;background:transparent!important;box-shadow:none!important;text-align:left;padding:0!important;color:#fff;width:min(560px,100%)}
 .hero .box .T{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.35)}
@@ -77,7 +79,7 @@ button{font:inherit;cursor:pointer}
 .box .who{font-family:'Oswald';letter-spacing:.12em;font-size:clamp(16px,2.4vw,20px);color:var(--wine)}
 .box small{display:block;color:var(--mute);font-size:14px;margin-top:6px}
 .box img{position:absolute;right:-28px;bottom:-6px;width:clamp(40px,6vw,58px)}
-@media(max-width:600px){.box img{right:-8px}.hero{min-height:min(700px,90vh);place-items:start;padding:20px 16px}.hero>#heroImg img{object-position:45% 50%}.hero::after{background:linear-gradient(180deg,rgba(40,20,30,.6) 0%,rgba(40,20,30,.2) 32%,rgba(40,20,30,0) 50%)}.hero .box h1{font-size:34px}.hero .box img{width:34px;margin-top:6px}}
+@media(max-width:600px){.box img{right:-8px}.hero{min-height:calc(133vw + 250px);place-items:start;padding:20px 16px}.hero>#heroImg img.hfg{object-position:50% 100%;padding:0}.hero::after{background:linear-gradient(180deg,rgba(40,20,30,.6) 0%,rgba(40,20,30,.2) 32%,rgba(40,20,30,0) 50%)}.hero .box h1{font-size:34px}.hero .box img{width:34px;margin-top:6px}}
 .about{background:var(--pink2)}
 .about .in,.place .in{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:36px;align-items:center;padding-block:40px}
 #smFoto>*{height:480px;width:100%;object-fit:cover;object-position:50% 20%;border-radius:18px}.about .ph{height:420px;background:repeating-linear-gradient(135deg,#fff 0 14px,#FFF6F8 14px 28px)}
@@ -264,7 +266,7 @@ if(C.nombreBlog){$('logo').textContent=C.nombreBlog.toUpperCase();document.title
 $('hAutora').textContent=(C.autora||'').toUpperCase();
 $('hSub').innerHTML=`Estudiante de ${or(C.semestre,'X')} semestre de Medicina · ${esc(C.universidad||'')}`;
 $('hFig').src=C.figura||'img/figura.webp';
-$('heroImg').innerHTML=C.fotoPortada?`<img src="${esc(C.fotoPortada)}" alt="Foto de portada">`:'<div class="ph">Foto de portada</div>';
+$('heroImg').innerHTML=C.fotoPortada?`<img class="hbg" src="${esc(C.fotoPortada)}" alt="" aria-hidden="true"><img class="hfg" src="${esc(C.fotoPortada)}" alt="Foto de portada">`:'<div class="ph">Foto de portada</div>';
 if(C.frase&&C.frase.trim())$('hFrase').textContent=C.frase;else $('hFrase').hidden=true;
 const sm=C.sobreMi||{};
 $('smFoto').innerHTML=sm.foto?`<img src="${esc(sm.foto)}" alt="Foto de ${esc(C.autora||'')}">`:'<div class="ph" style="background:repeating-linear-gradient(135deg,#fff 0 14px,#FFF6F8 14px 28px)">Tu foto</div>';
